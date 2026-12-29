@@ -1,0 +1,11 @@
+{
+  "version": "5.3.1",
+  "frames": 120,
+  "active": 32,
+  "passive": 17,
+  "compound_sectors": 192,
+  "slider_count": 32,
+  "baked": true,
+  "elapsed_sec": 14.57084310008213,
+  "sha256_source": "b7f060874245db5d82a71575a79813cb4bd42677a4bc837904115a2e85a8f957"
+}

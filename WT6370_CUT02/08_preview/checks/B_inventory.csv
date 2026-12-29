@@ -1,0 +1,981 @@
+﻿object,type,parent,hide_render,collection,materials,modifiers,action,drivers
+AIR   /   gas domain,MESH,,False,80   /   Gas experiment,Tracer   /   cyan inlet to gold wake,FLUID,,0
+Access hatch datum,EMPTY,Tower section 1,False,03   /   Tapered tower,,,,0
+Aerofoil 1,MESH,Pitch axis 1,False,08   /   Blade A,02 / Oyster enamel | 11 / Safety vermilion | 07 / North sea enamel | 08 / Turquoise,FLUID,,0
+Aerofoil 2,MESH,Pitch axis 2,False,09   /   Blade B,02 / Oyster enamel | 11 / Safety vermilion | 07 / North sea enamel | 08 / Turquoise,FLUID,,0
+Aerofoil 3,MESH,Pitch axis 3,False,10   /   Blade C,02 / Oyster enamel | 11 / Safety vermilion | 07 / North sea enamel | 08 / Turquoise,FLUID,,0
+Aft trim,MESH,Hub core,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Anchor land,MESH,Anchor plate,False,02   /   Anchors and torquing,04 / Bright nickel,,,0
+Anchor plate,MESH,Stage origin,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 01,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 02,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 03,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 04,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 05,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 06,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 07,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 08,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 09,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 10,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 11,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 12,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 13,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 14,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 15,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 16,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anemometer cup,MESH,Wind sensor,False,06   /   Nacelle fairings,05 / Gunmetal,,,0
+Anemometer cup.001,MESH,Wind sensor,False,06   /   Nacelle fairings,05 / Gunmetal,,,0
+Anemometer cup.002,MESH,Wind sensor,False,06   /   Nacelle fairings,05 / Gunmetal,,,0
+Beacon shield,MESH,Roof module,False,06   /   Nacelle fairings,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing block,MESH,Forward bearing,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing end,MESH,Forward bearing,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Bearing end.001,MESH,Forward bearing,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener carrier,EMPTY,Forward bearing,False,05   /   Powertrain,,,,0
+Bearing fastener carrier.001,EMPTY,Forward bearing,False,05   /   Powertrain,,,,0
+Bearing fastener.001,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.002,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.003,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.004,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.005,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.006,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.007,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.008,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.009,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.010,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.011,MESH,Bearing fastener carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.012,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.013,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.014,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.015,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.016,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.017,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.018,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.019,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.020,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.021,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.022,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing fastener.023,MESH,Bearing fastener carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Bearing outer race,MESH,Forward bearing,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Bearing outer race.001,MESH,Forward bearing,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Bedplate,EMPTY,,False,04   /   Yaw and bedplate,,,,0
+Bedplate inset,MESH,Bedplate,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Belt line,MESH,Port service panel,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Belt line.001,MESH,Starboard service panel,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Bezel underside,MESH,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Blade root 1,EMPTY,Pitch axis 1,False,08   /   Blade A,,,,0
+Blade root 2,EMPTY,Pitch axis 2,False,09   /   Blade B,,,,0
+Blade root 3,EMPTY,Pitch axis 3,False,10   /   Blade C,,,,0
+Boundary  /  mast,MESH,,True,82   /   Simplified solids,,FLUID,,0
+Boundary  /  nacelle,MESH,,True,82   /   Simplified solids,,FLUID,,0
+Bracket  /  0,MESH,,False,83   /   Tracer rake  [visual guide only],04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Bracket  /  6,MESH,,False,83   /   Tracer rake  [visual guide only],04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Concrete bearing cap,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.001,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.002,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.003,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.004,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.005,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.006,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.007,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.008,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.009,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.010,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.011,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.012,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.013,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.014,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.015,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.016,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.017,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.018,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.019,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.020,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.021,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.022,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.023,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.024,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.025,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.026,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.027,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.028,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.029,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.030,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Cooling fin.031,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Copper turn 00,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 01,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 02,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 03,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 04,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 05,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 06,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 07,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 08,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 09,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 10,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 11,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 12,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 13,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 14,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 15,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 16,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 17,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 18,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 19,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 20,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 21,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 22,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 23,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 24,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 25,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 26,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 27,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 28,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Copper turn 29,CURVE,Generator,False,05   /   Powertrain,10 / Copper stator,,,0
+Coupling flange 1,EMPTY,,False,03   /   Tapered tower,,,,0
+Coupling flange 2,EMPTY,,False,03   /   Tapered tower,,,,0
+Coupling ring,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Coupling ring.001,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Cover,MESH,Multiplier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw carrier,EMPTY,Multiplier,False,05   /   Powertrain,,,,0
+Cover screw carrier.001,EMPTY,Multiplier,False,05   /   Powertrain,,,,0
+Cover screw.001,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.002,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.003,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.004,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.005,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.006,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.007,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.008,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.009,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.010,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.011,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.012,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.013,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.014,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.015,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.016,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.017,MESH,Cover screw carrier,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.018,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.019,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.020,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.021,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.022,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.023,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.024,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.025,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.026,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.027,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.028,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.029,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.030,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.031,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.032,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.033,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.034,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover screw.035,MESH,Cover screw carrier.001,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Cover.001,MESH,Multiplier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Cuff,MESH,Blade root 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Cuff line,MESH,Blade root 1,False,08   /   Blade A,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Cuff line.001,MESH,Blade root 2,False,09   /   Blade B,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Cuff line.002,MESH,Blade root 3,False,10   /   Blade C,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Cuff.001,MESH,Blade root 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Cuff.002,MESH,Blade root 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Cup axle,MESH,Wind sensor,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Deck sole,MESH,Bedplate,False,04   /   Yaw and bedplate,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Dial face,MESH,Stage origin,False,01   /   Studio plinth,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Door hinge,MESH,Access hatch datum,False,03   /   Tapered tower,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Door hinge.001,MESH,Access hatch datum,False,03   /   Tapered tower,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Drive bush,MESH,Forward bearing,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Drive bush.001,MESH,Forward bearing,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Drive shaft,MESH,Main drive,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+End bell,MESH,Generator,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+End bell.001,MESH,Generator,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+End cap,MESH,Generator,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+End cap.001,MESH,Generator,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.001,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.002,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.003,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.004,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.005,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.006,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.007,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.008,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.009,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Exhaust.010,MESH,Tail fairing,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Flange inlay,MESH,Tower section 1,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Flange inlay.001,MESH,Tower section 2,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Flow  /  traverse,CAMERA,,False,90   /   Camera path,,,Flow  /  traverseAction,0
+Flow  /  traverse  /  Gaze,EMPTY,,False,90   /   Camera path,,,Flow  /  traverse  /  GazeAction,0
+Foot collar,MESH,Tower section 1,False,03   /   Tapered tower,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Forward bearing,EMPTY,Offstage transfer,False,05   /   Powertrain,,,,0
+Front receiver,MESH,Nacelle throat,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Gear face,MESH,Multiplier,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Gear face.001,MESH,Multiplier,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Generator,EMPTY,Offstage transfer,False,05   /   Powertrain,,,,0
+Handle,MESH,Access hatch datum,False,03   /   Tapered tower,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Handrail,CURVE,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,,,0
+Handrail.001,CURVE,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,,,0
+Hatch frame,MESH,Access hatch datum,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hatch inlet,MESH,Access hatch datum,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hatch inlet.001,MESH,Access hatch datum,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hatch inlet.002,MESH,Access hatch datum,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hatch inlet.003,MESH,Access hatch datum,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hatch inlet.004,MESH,Access hatch datum,False,03   /   Tapered tower,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hatch leaf,MESH,Access hatch datum,False,03   /   Tapered tower,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Hatch seal,MESH,Access hatch datum,False,03   /   Tapered tower,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.001,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.002,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.003,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.004,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.005,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.006,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.007,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.008,MESH,Forward bearing,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.009,MESH,Forward bearing,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.010,MESH,Forward bearing,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hex foot.011,MESH,Forward bearing,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub back sleeve,MESH,Hub core,False,07   /   Rotor,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Hub bearing,MESH,Hub core,False,07   /   Rotor,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt carrier,EMPTY,Hub core,False,07   /   Rotor,,,,0
+Hub bolt.001,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.002,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.003,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.004,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.005,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.006,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.007,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.008,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.009,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.010,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.011,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.012,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.013,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.014,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub bolt.015,MESH,Hub bolt carrier,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Hub core,EMPTY,Rotor carrier,False,07   /   Rotor,,,,0
+Hub key,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key carrier,EMPTY,Hub core,False,07   /   Rotor,,,,0
+Hub key.001,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key.002,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key.003,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key.004,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key.005,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key.006,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub key.007,MESH,Hub key carrier,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Hub lip,MESH,Hub core,False,07   /   Rotor,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Infinity floor,MESH,,False,01   /   Studio plinth,Twilight | infinity sweep,,,0
+Inlet  /  seven parallel tracers,MESH,,True,81   /   Tracer inlet,,FLUID,,0
+Inlet 01  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 01  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 01  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 01  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 02  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 02  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 02  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 02  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 03  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 03  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 03  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 03  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 04  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 04  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 04  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 04  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 05  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 05  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 05  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 05  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 06  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 06  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 06  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 06  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 07  /  chamber,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 07  /  ferrule,MESH,,False,83   /   Tracer rake  [visual guide only],03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 07  /  index,MESH,,False,83   /   Tracer rake  [visual guide only],13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Inlet 07  /  outlet,MESH,,False,83   /   Tracer rake  [visual guide only],08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Inner register,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Inner tie,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.001,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.002,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.003,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.004,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.005,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.006,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.007,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.008,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.009,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.010,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.011,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.012,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.013,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.014,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.015,MESH,Tower section 1,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.016,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.017,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.018,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.019,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.020,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.021,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.022,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.023,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.024,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.025,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.026,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.027,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.028,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.029,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.030,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inner tie.031,MESH,Tower section 2,False,03   /   Tapered tower,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Inspection port,EMPTY,Hub core,False,07   /   Rotor,,,,0
+Inspection port.001,EMPTY,Hub core,False,07   /   Rotor,,,,0
+Inspection port.002,EMPTY,Hub core,False,07   /   Rotor,,,,0
+Intake slot,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.001,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.002,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.003,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.004,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.005,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.006,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.007,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.008,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.009,MESH,Port service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.010,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.011,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.012,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.013,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.014,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.015,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.016,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.017,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.018,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake slot.019,MESH,Starboard service panel,False,06   /   Nacelle fairings,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.001,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.002,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.003,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.004,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.005,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.006,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.007,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.008,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.009,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.010,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.011,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.012,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.013,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.014,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.015,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.016,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.017,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.018,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Intake vane.019,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 01,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 02,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 03,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 04,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 05,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 06,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 07,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 08,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 09,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 10,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 11,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 12,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 13,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 14,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 15,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Keeper 16,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Key,MESH,Inspection port,False,07   /   Rotor,06 / Elastomer,BEVEL | WEIGHTED_NORMAL,,0
+Key land,MESH,Hub core,False,07   /   Rotor,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Key.001,MESH,Inspection port.001,False,07   /   Rotor,06 / Elastomer,BEVEL | WEIGHTED_NORMAL,,0
+Key.002,MESH,Inspection port.002,False,07   /   Rotor,06 / Elastomer,BEVEL | WEIGHTED_NORMAL,,0
+Latch,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.001,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.002,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.003,MESH,Port service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.004,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.005,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.006,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Latch.007,MESH,Starboard service panel,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Light guide,MESH,Stage origin,False,01   /   Studio plinth,13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Lip seal,MESH,Nacelle throat,False,06   /   Nacelle fairings,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Lock wire,MESH,Hub core,False,07   /   Rotor,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Longeron,MESH,Bedplate,False,04   /   Yaw and bedplate,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Longeron.001,MESH,Bedplate,False,04   /   Yaw and bedplate,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Lower gasket,MESH,Tower section 1,False,03   /   Tapered tower,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Lower ring,MESH,Coupling flange 1,False,03   /   Tapered tower,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Lower ring.001,MESH,Coupling flange 2,False,03   /   Tapered tower,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Main bed,MESH,Bedplate,False,04   /   Yaw and bedplate,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Main drive,EMPTY,,False,05   /   Powertrain,,,,1
+Maintenance panel,MESH,Roof module,False,06   /   Nacelle fairings,15 / White ceramic inlay,BEVEL | WEIGHTED_NORMAL,,0
+Mast,MESH,Roof module,False,06   /   Nacelle fairings,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Mast.001,MESH,Roof module,False,06   /   Nacelle fairings,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Meter arm,CURVE,Wind sensor,False,06   /   Nacelle fairings,03 / Satin stainless,,,0
+Meter arm.001,CURVE,Wind sensor,False,06   /   Nacelle fairings,03 / Satin stainless,,,0
+Meter arm.002,CURVE,Wind sensor,False,06   /   Nacelle fairings,03 / Satin stainless,,,0
+Milled bezel,MESH,Stage origin,False,01   /   Studio plinth,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Multiplier,EMPTY,Offstage transfer,False,05   /   Powertrain,,,,0
+Nacelle throat,EMPTY,Offstage transfer,False,06   /   Nacelle fairings,,,,0
+Navigation light,MESH,Roof module,False,06   /   Nacelle fairings,14 / Ruby beacon,BEVEL | WEIGHTED_NORMAL,,0
+Nose plate,MESH,Nacelle throat,False,06   /   Nacelle fairings,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown,MESH,Torque nut 01,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.001,MESH,Torque nut 02,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.002,MESH,Torque nut 03,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.003,MESH,Torque nut 04,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.004,MESH,Torque nut 05,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.005,MESH,Torque nut 06,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.006,MESH,Torque nut 07,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.007,MESH,Torque nut 08,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.008,MESH,Torque nut 09,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.009,MESH,Torque nut 10,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.010,MESH,Torque nut 11,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.011,MESH,Torque nut 12,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.012,MESH,Torque nut 13,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.013,MESH,Torque nut 14,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.014,MESH,Torque nut 15,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.015,MESH,Torque nut 16,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Offstage transfer,EMPTY,,False,05   /   Powertrain,,,,0
+Oil seal,MESH,Drive shaft,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Oil seal.001,MESH,Drive shaft,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Outer register,MESH,Stage origin,False,01   /   Studio plinth,03 / Satin stainless,,,0
+Pedestal,MESH,Generator,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pedestal.001,MESH,Generator,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pedestal.002,MESH,Multiplier,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pedestal.003,MESH,Multiplier,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pedestal.004,MESH,Forward bearing,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pedestal.005,MESH,Forward bearing,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Perimeter index,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.001,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.002,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.003,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.004,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.005,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.006,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.007,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.008,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.009,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.010,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.011,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.012,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.013,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.014,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.015,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.016,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.017,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.018,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.019,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.020,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.021,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.022,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.023,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.024,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.025,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.026,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.027,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.028,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.029,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.030,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.031,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.032,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.033,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.034,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.035,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.036,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.037,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.038,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.039,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.040,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.041,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.042,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.043,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.044,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.045,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.046,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.047,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.048,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.049,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.050,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.051,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.052,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.053,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.054,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.055,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.056,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.057,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.058,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.059,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.060,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.061,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.062,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.063,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.064,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.065,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.066,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.067,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.068,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.069,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.070,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.071,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.072,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.073,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.074,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.075,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.076,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.077,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.078,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.079,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.080,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.081,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.082,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.083,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.084,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.085,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.086,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.087,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.088,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.089,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.090,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.091,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.092,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.093,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.094,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.095,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.096,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.097,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.098,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.099,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.100,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.101,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.102,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.103,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.104,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.105,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.106,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.107,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.108,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.109,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.110,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.111,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.112,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.113,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.114,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.115,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.116,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.117,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.118,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.119,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Pilot inset,MESH,Stage origin,False,02   /   Anchors and torquing,06 / Elastomer,,,0
+Pilot recess,MESH,Anchor plate,False,02   /   Anchors and torquing,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Pitch axis 1,EMPTY,Rotor carrier,False,08   /   Blade A,,,,0
+Pitch axis 2,EMPTY,Rotor carrier,False,09   /   Blade B,,,,0
+Pitch axis 3,EMPTY,Rotor carrier,False,10   /   Blade C,,,,0
+Pitch brace,MESH,Pitch collar 1,False,08   /   Blade A,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pitch brace.001,MESH,Pitch collar 2,False,09   /   Blade B,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pitch brace.002,MESH,Pitch collar 3,False,10   /   Blade C,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Pitch collar 1,EMPTY,Pitch axis 1,False,08   /   Blade A,,,,0
+Pitch collar 2,EMPTY,Pitch axis 2,False,09   /   Blade B,,,,0
+Pitch collar 3,EMPTY,Pitch axis 3,False,10   /   Blade C,,,,0
+Pitch seat,MESH,Pitch collar 1,False,08   /   Blade A,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Pitch seat.001,MESH,Pitch collar 2,False,09   /   Blade B,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Pitch seat.002,MESH,Pitch collar 3,False,10   /   Blade C,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.001,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.002,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.003,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.004,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.005,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.006,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.007,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.008,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.009,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.010,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.011,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.012,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.013,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.014,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.015,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.016,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.017,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.018,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.019,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.020,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.021,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.022,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.023,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.024,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.025,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.026,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.027,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.028,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.029,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.030,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.031,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.032,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.033,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.034,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.035,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.036,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.037,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.038,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.039,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.040,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Pitch stud.041,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Planetary drum,MESH,Multiplier,False,05   /   Powertrain,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Plug,MESH,Inspection port,False,07   /   Rotor,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Plug.001,MESH,Inspection port.001,False,07   /   Rotor,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Plug.002,MESH,Inspection port.002,False,07   /   Rotor,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Port service panel,EMPTY,,False,06   /   Nacelle fairings,,,,0
+Probe socket,MESH,Roof module,False,06   /   Nacelle fairings,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Probe socket.001,MESH,Roof module,False,06   /   Nacelle fairings,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+RIG | Drive,ARMATURE,,False,12   /   Motion controls,,,RIG | DriveAction,0
+Rail screw,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.001,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.002,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.003,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.004,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.005,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.006,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.007,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.008,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.009,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.010,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.011,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.012,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.013,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.014,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.015,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.016,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.017,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.018,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.019,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.020,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.021,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.022,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Rail screw.023,MESH,Bedplate,False,04   /   Yaw and bedplate,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Recess,MESH,Inspection port,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Recess.001,MESH,Inspection port.001,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Recess.002,MESH,Inspection port.002,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Recessed foot,MESH,Stage origin,False,01   /   Studio plinth,06 / Elastomer,BEVEL | WEIGHTED_NORMAL,,0
+Reflector,MESH,Port service panel,False,06   /   Nacelle fairings,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Reflector.001,MESH,Starboard service panel,False,06   /   Nacelle fairings,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Registration arrow,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Registration arrow.001,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Registration arrow.002,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Registration arrow.003,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Rim hairline,MESH,Stage origin,False,01   /   Studio plinth,04 / Bright nickel,,,0
+Roof,MESH,Roof module,False,06   /   Nacelle fairings,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Roof module,EMPTY,Offstage transfer,False,06   /   Nacelle fairings,,,,0
+Roof screw,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.001,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.002,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.003,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.004,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.005,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.006,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.007,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.008,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Roof screw.009,MESH,Roof module,False,06   /   Nacelle fairings,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Root saddle,MESH,Blade root 1,False,08   /   Blade A,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Root saddle.001,MESH,Blade root 2,False,09   /   Blade B,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Root saddle.002,MESH,Blade root 3,False,10   /   Blade C,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Rotor carrier,EMPTY,,False,07   /   Rotor,,,,1
+Saddle foot,MESH,Generator,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Saddle foot.001,MESH,Multiplier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Saddle foot.002,MESH,Forward bearing,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Seal,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Seal shield,MESH,Nacelle throat,False,06   /   Nacelle fairings,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Seal stripe,MESH,Coupling flange 1,False,03   /   Tapered tower,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Seal stripe.001,MESH,Coupling flange 2,False,03   /   Tapered tower,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Seal.001,MESH,Multiplier,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Sealing lip,MESH,Pitch collar 1,False,08   /   Blade A,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Sealing lip.001,MESH,Pitch collar 2,False,09   /   Blade B,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Sealing lip.002,MESH,Pitch collar 3,False,10   /   Blade C,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Segmented race,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.001,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.002,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.003,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.004,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.005,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.006,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.007,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Shell 1.1,MESH,Tower section 1,False,03   /   Tapered tower,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Shell 1.2,MESH,Tower section 1,False,03   /   Tapered tower,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Shell 1.3,MESH,Tower section 1,False,03   /   Tapered tower,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Shell 1.4,MESH,Tower section 1,False,03   /   Tapered tower,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Shell 1.5,MESH,Tower section 1,False,03   /   Tapered tower,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Shell 2.1,MESH,Tower section 2,False,03   /   Tapered tower,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Shell 3.1,MESH,Tower section 3,False,03   /   Tapered tower,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.001,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.002,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.003,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.004,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.005,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.006,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.007,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.008,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.009,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.010,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.011,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.012,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.013,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.014,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.015,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.016,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.017,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.018,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoe cap.019,MESH,Tower section 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Shoulder,MESH,Multiplier,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Shoulder.001,MESH,Multiplier,False,05   /   Powertrain,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Sill,MESH,Anchor plate,False,02   /   Anchors and torquing,07 / North sea enamel,,,0
+Sky vault,MESH,,False,01   /   Studio plinth,Twilight | infinity sweep,,,0
+Skylight gasket,MESH,Roof module,False,06   /   Nacelle fairings,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Slip band,MESH,Generator,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Slip band.001,MESH,Generator,False,05   /   Powertrain,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Socket trace,MESH,Stage origin,False,01   /   Studio plinth,03 / Satin stainless,,,0
+Speed mark,MESH,Port service panel,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Speed mark.001,MESH,Port service panel,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Speed mark.002,MESH,Port service panel,False,06   /   Nacelle fairings,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Speed mark.003,MESH,Starboard service panel,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Speed mark.004,MESH,Starboard service panel,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Speed mark.005,MESH,Starboard service panel,False,06   /   Nacelle fairings,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Spigot flange,MESH,Hub core,False,07   /   Rotor,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Spinner,EMPTY,Rotor carrier,False,11   /   Nose cone,,,,0
+Spinner cowl,MESH,Spinner,False,11   /   Nose cone,02 / Oyster enamel,FLUID,,0
+Spinner lip,MESH,Spinner,False,11   /   Nose cone,08 / Turquoise,BEVEL | WEIGHTED_NORMAL,,0
+Spinner seam,MESH,Spinner,False,11   /   Nose cone,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.001,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.002,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.003,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.004,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.005,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.006,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.007,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.008,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.009,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.010,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.011,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.012,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.013,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.014,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.015,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.016,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.017,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.018,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.019,MESH,Coupling flange 1,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.020,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.021,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.022,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.023,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.024,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.025,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.026,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.027,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.028,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.029,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.030,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.031,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.032,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.033,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.034,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.035,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.036,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.037,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.038,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Splice bolt.039,MESH,Coupling flange 2,False,03   /   Tapered tower,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Stage origin,EMPTY,,False,01   /   Studio plinth,,,,0
+Starboard service panel,EMPTY,,False,06   /   Nacelle fairings,,,,0
+Stator band,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Stator band.001,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Stator band.002,MESH,Generator,False,05   /   Powertrain,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Stator body,MESH,Generator,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie carrier,EMPTY,Generator,False,05   /   Powertrain,,,,0
+Stator tie carrier.001,EMPTY,Generator,False,05   /   Powertrain,,,,0
+Stator tie.001,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.002,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.003,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.004,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.005,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.006,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.007,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.008,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.009,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.010,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.011,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.012,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.013,MESH,Stator tie carrier,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.014,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.015,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.016,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.017,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.018,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.019,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.020,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.021,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.022,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.023,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.024,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.025,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.026,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Stator tie.027,MESH,Stator tie carrier.001,False,05   /   Powertrain,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Step,MESH,Access hatch datum,False,03   /   Tapered tower,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Tail fairing,EMPTY,,False,06   /   Nacelle fairings,,,,0
+Tail grille rim,MESH,Tail fairing,False,06   /   Nacelle fairings,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Tail shield,MESH,Tail fairing,False,06   /   Nacelle fairings,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.001,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.002,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.003,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.004,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.005,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.006,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.007,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.008,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.009,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.010,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.011,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.012,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.013,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.014,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.015,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.016,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.017,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.018,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.019,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.020,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.021,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.022,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.023,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.024,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.025,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.026,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.027,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.028,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.029,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.030,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.031,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.032,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.033,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.034,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.035,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.036,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.037,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.038,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.039,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.040,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.041,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.042,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.043,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.044,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.045,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.046,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.047,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.048,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.049,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.050,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.051,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.052,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.053,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.054,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.055,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.056,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.057,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.058,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.059,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.060,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.061,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.062,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.063,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket carrier,EMPTY,Nacelle throat,False,06   /   Nacelle fairings,,,,0
+Throat socket.001,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.002,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.003,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.004,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.005,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.006,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.007,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.008,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.009,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.010,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.011,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.012,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.013,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.014,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Throat socket.015,MESH,Throat socket carrier,False,06   /   Nacelle fairings,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 01,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 02,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 03,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 04,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 05,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 06,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 07,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 08,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 09,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 10,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 11,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 12,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 13,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 14,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 15,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 16,MESH,Stage origin,False,02   /   Anchors and torquing,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Tower section 1,EMPTY,,False,03   /   Tapered tower,,,,0
+Tower section 2,EMPTY,,False,03   /   Tapered tower,,,,0
+Tower section 3,EMPTY,,False,03   /   Tapered tower,,,,0
+Upper ring,MESH,Coupling flange 1,False,03   /   Tapered tower,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Upper ring.001,MESH,Coupling flange 2,False,03   /   Tapered tower,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Upstream manifold,MESH,,False,83   /   Tracer rake  [visual guide only],05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Weather seal,MESH,Port service panel,False,06   /   Nacelle fairings,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Weather seal.001,MESH,Starboard service panel,False,06   /   Nacelle fairings,01 / Glacier porcelain,BEVEL | WEIGHTED_NORMAL,,0
+Wind   /   +Y,EMPTY,,False,81   /   Tracer inlet,,,,0
+Wind sensor,EMPTY,Roof module,False,06   /   Nacelle fairings,,,,0
+Yaw bearing,EMPTY,,False,04   /   Yaw and bedplate,,,,0
+Yaw key,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.001,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.002,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.003,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.004,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.005,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.006,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.007,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.008,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.009,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.010,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.011,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.012,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.013,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.014,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.015,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.016,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.017,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.018,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.019,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.020,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.021,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.022,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.023,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.024,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.025,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.026,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.027,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.028,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.029,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.030,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.031,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.032,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.033,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.034,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw key.035,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw land 0,MESH,Yaw bearing,False,04   /   Yaw and bedplate,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Yaw land 1,MESH,Yaw bearing,False,04   /   Yaw and bedplate,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,,0
+Yaw land 2,MESH,Yaw bearing,False,04   /   Yaw and bedplate,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Yaw land 3,MESH,Yaw bearing,False,04   /   Yaw and bedplate,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Yaw land 4,MESH,Yaw bearing,False,04   /   Yaw and bedplate,06 / Elastomer,BEVEL | WEIGHTED_NORMAL,,0

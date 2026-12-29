@@ -1,0 +1,1 @@
+solid = pipe(.512,.238,.11,segs=128) | cut([cyl(.021,.2,segs=32,at=(.422*cos(2*pi*i/16),.422*sin(2*pi*i/16),0)) for i in range(16)])

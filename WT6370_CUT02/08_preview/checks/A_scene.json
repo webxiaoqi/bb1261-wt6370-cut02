@@ -1,0 +1,74 @@
+{
+  "project": "A_Anchor_seating.blend",
+  "sha256": "fe0d57fab880e139b2538de5a5dcedaec9ef7c3d897175e50f544846415f9bfa",
+  "version": "5.3.1",
+  "scene": "A   /   Ground contact   /   CUT02",
+  "objects": 504,
+  "mesh_data": 276,
+  "materials": 11,
+  "armatures": 0,
+  "lights": 0,
+  "linked_libraries": 0,
+  "embedded_images": [
+    "Atelier | panoramic softboxes"
+  ],
+  "unpacked_files": [],
+  "fonts": [],
+  "manual_script_required": false,
+  "screen_code": [],
+  "unresolved_modifiers": [],
+  "broken_drivers": [],
+  "geometry_repairs": [],
+  "invalid_matrix_count": 0,
+  "paths_outside_project": 0,
+  "cache_files_missing": 0,
+  "zero_user_counts": {
+    "objects": 0,
+    "meshes": 0,
+    "materials": 0,
+    "cameras": 0,
+    "actions": 0,
+    "armatures": 0,
+    "textures": 0,
+    "curves": 0,
+    "collections": 0,
+    "node_groups": 0,
+    "images": 0
+  },
+  "render": {
+    "size": [
+      1920,
+      1080
+    ],
+    "scale": 100,
+    "frames": [
+      1,
+      120
+    ],
+    "fps": 24.0,
+    "engine": "CYCLES",
+    "samples": 12,
+    "denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "format": "PNG",
+    "depth": "16",
+    "color_mode": "RGB",
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.2199999988079071,
+    "gamma": 1.0,
+    "path": "//../04_render/A/f_"
+  },
+  "rigid_cached": true,
+  "rigid_bodies": 241,
+  "fluid_modifiers": 0,
+  "distinct_camera_positions": 120,
+  "watch_outside": [],
+  "camera": "Assembly  /  guided descent",
+  "watch_bounds": [
+    0.09103529705041946,
+    0.8406430053181708,
+    0.10533564882742474,
+    0.9521092391589936
+  ]
+}

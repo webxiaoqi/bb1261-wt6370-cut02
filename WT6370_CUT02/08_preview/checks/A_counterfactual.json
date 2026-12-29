@@ -1,0 +1,10 @@
+{
+  "part": "Keeper 13",
+  "removed": "Anchor plate collision only",
+  "test_frame": 30,
+  "cache_frames": 55,
+  "supported": 1.2599883079528809,
+  "without": -2.9289495944976807,
+  "before_release_abs_max": 0.0,
+  "sha256_source": "51a9e39a0eb93c3654c00416c3a002ed08bc1faa889294e099fcf586ee64e693"
+}

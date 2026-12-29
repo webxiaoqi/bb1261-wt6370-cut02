@@ -1,0 +1,423 @@
+{
+  "rig_tests": [
+    {
+      "project": "WT6370.blend",
+      "sha256": "b7f060874245db5d82a71575a79813cb4bd42677a4bc837904115a2e85a8f957",
+      "armature": "RIG | Drive",
+      "bone_count": 1,
+      "name": "DRIVE",
+      "parent": null,
+      "rotation_mode": "XYZ",
+      "location_locks": [
+        true,
+        true,
+        true
+      ],
+      "rotation_locks_xyz": [
+        true,
+        false,
+        true
+      ],
+      "scale_locks": [
+        true,
+        true,
+        true
+      ],
+      "action": "RIG | DriveAction",
+      "curve": "pose.bones[\"DRIVE\"].rotation_euler",
+      "array_index": 1,
+      "points": [
+        {
+          "frame": 552,
+          "degrees": 0.0,
+          "interpolation": "BEZIER",
+          "handle_L_frame_deg": [
+            536.0,
+            0.0
+          ],
+          "handle_R_frame_deg": [
+            568.0,
+            0.0
+          ]
+        },
+        {
+          "frame": 600,
+          "degrees": 86.250003,
+          "interpolation": "BEZIER",
+          "handle_L_frame_deg": [
+            584.0,
+            28.75000449972744
+          ],
+          "handle_R_frame_deg": [
+            624.0,
+            172.5000065077971
+          ]
+        },
+        {
+          "frame": 672,
+          "degrees": 345.000013,
+          "interpolation": "BEZIER",
+          "handle_L_frame_deg": [
+            648.0,
+            258.75002342207404
+          ],
+          "handle_R_frame_deg": [
+            696.0,
+            431.25000260911446
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "driven": "Main drive",
+          "field": "rotation_euler",
+          "array_index": 1,
+          "method": "AVERAGE",
+          "variable": "SINGLE_PROP",
+          "source": "RIG | Drive",
+          "channel": "pose.bones[\"DRIVE\"].rotation_euler[1]"
+        },
+        {
+          "driven": "Rotor carrier",
+          "field": "rotation_euler",
+          "array_index": 1,
+          "method": "AVERAGE",
+          "variable": "SINGLE_PROP",
+          "source": "RIG | Drive",
+          "channel": "pose.bones[\"DRIVE\"].rotation_euler[1]"
+        }
+      ],
+      "original_test_frame": 600,
+      "original_angle_deg": 86.25000325389856,
+      "max_sync_error_rad": 5.960464477539063e-08,
+      "checked_frames": 121,
+      "rig_space_head": [
+        0.0,
+        -1.125,
+        5.059999942779541
+      ],
+      "rig_space_tail": [
+        0.0,
+        0.7839999794960022,
+        5.059999942779541
+      ],
+      "probe": {
+        "unsaved_pose_delta_degrees": 10,
+        "after_deg": 96.25000125544419,
+        "results": [
+          {
+            "node": "Main drive",
+            "parents_and_node": [
+              "Main drive"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Drive shaft",
+            "parents_and_node": [
+              "Main drive",
+              "Drive shaft"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Rotor carrier",
+            "parents_and_node": [
+              "Rotor carrier"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Hub core",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Hub core"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Pitch axis 1",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 1"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Pitch axis 2",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 2"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Pitch axis 3",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 3"
+            ],
+            "world_rotation_change_deg": 9.999892133613493,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Aerofoil 1",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 1",
+              "Aerofoil 1"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Aerofoil 2",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 2",
+              "Aerofoil 2"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Aerofoil 3",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 3",
+              "Aerofoil 3"
+            ],
+            "world_rotation_change_deg": 9.999892133613493,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Spinner",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Spinner"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          }
+        ],
+        "scope": "Muted the keyed DRIVE rotation temporarily in memory. Compared object world orientation. No fluid rebake, no save to source."
+      }
+    },
+    {
+      "project": "B_Rotor_flow.blend",
+      "sha256": "9b19d6cd46d4192e25d63345968526537b342acbca60fbcf62349864c65feefb",
+      "armature": "RIG | Drive",
+      "bone_count": 1,
+      "name": "DRIVE",
+      "parent": null,
+      "rotation_mode": "XYZ",
+      "location_locks": [
+        true,
+        true,
+        true
+      ],
+      "rotation_locks_xyz": [
+        true,
+        false,
+        true
+      ],
+      "scale_locks": [
+        true,
+        true,
+        true
+      ],
+      "action": "RIG | DriveAction",
+      "curve": "pose.bones[\"DRIVE\"].rotation_euler",
+      "array_index": 1,
+      "points": [
+        {
+          "frame": 0,
+          "degrees": 0.0,
+          "interpolation": "BEZIER",
+          "handle_L_frame_deg": [
+            -16.0,
+            0.0
+          ],
+          "handle_R_frame_deg": [
+            16.0,
+            0.0
+          ]
+        },
+        {
+          "frame": 48,
+          "degrees": 86.250003,
+          "interpolation": "BEZIER",
+          "handle_L_frame_deg": [
+            32.0,
+            28.75000449972744
+          ],
+          "handle_R_frame_deg": [
+            72.0,
+            172.5000065077971
+          ]
+        },
+        {
+          "frame": 120,
+          "degrees": 345.000013,
+          "interpolation": "BEZIER",
+          "handle_L_frame_deg": [
+            96.0,
+            258.75002342207404
+          ],
+          "handle_R_frame_deg": [
+            144.0,
+            431.25000260911446
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "driven": "Main drive",
+          "field": "rotation_euler",
+          "array_index": 1,
+          "method": "AVERAGE",
+          "variable": "SINGLE_PROP",
+          "source": "RIG | Drive",
+          "channel": "pose.bones[\"DRIVE\"].rotation_euler[1]"
+        },
+        {
+          "driven": "Rotor carrier",
+          "field": "rotation_euler",
+          "array_index": 1,
+          "method": "AVERAGE",
+          "variable": "SINGLE_PROP",
+          "source": "RIG | Drive",
+          "channel": "pose.bones[\"DRIVE\"].rotation_euler[1]"
+        }
+      ],
+      "original_test_frame": 48,
+      "original_angle_deg": 86.25000325389856,
+      "max_sync_error_rad": 5.960464477539063e-08,
+      "checked_frames": 120,
+      "rig_space_head": [
+        0.0,
+        -1.125,
+        5.059999942779541
+      ],
+      "rig_space_tail": [
+        0.0,
+        0.7839999794960022,
+        5.059999942779541
+      ],
+      "probe": {
+        "unsaved_pose_delta_degrees": 10,
+        "after_deg": 96.25000125544419,
+        "results": [
+          {
+            "node": "Main drive",
+            "parents_and_node": [
+              "Main drive"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Drive shaft",
+            "parents_and_node": [
+              "Main drive",
+              "Drive shaft"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Rotor carrier",
+            "parents_and_node": [
+              "Rotor carrier"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Hub core",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Hub core"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Pitch axis 1",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 1"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Pitch axis 2",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 2"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Pitch axis 3",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 3"
+            ],
+            "world_rotation_change_deg": 9.999892133613493,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Aerofoil 1",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 1",
+              "Aerofoil 1"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Aerofoil 2",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 2",
+              "Aerofoil 2"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Aerofoil 3",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Pitch axis 3",
+              "Aerofoil 3"
+            ],
+            "world_rotation_change_deg": 9.999892133613493,
+            "world_origin_travel_BU": 0.0
+          },
+          {
+            "node": "Spinner",
+            "parents_and_node": [
+              "Rotor carrier",
+              "Spinner"
+            ],
+            "world_rotation_change_deg": 9.999970680788948,
+            "world_origin_travel_BU": 0.0
+          }
+        ],
+        "scope": "Muted the keyed DRIVE rotation temporarily in memory. Compared object world orientation. No fluid rebake, no save to source."
+      }
+    }
+  ],
+  "notes": "A_Anchor_seating uses rigid bodies and sliders, without an armature. The control bone is for the drive only. The other assembly parts are keyed as objects. Neither skin deformation nor a fluid-driven shaft is claimed."
+}

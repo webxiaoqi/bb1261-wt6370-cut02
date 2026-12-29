@@ -1,0 +1,1 @@
+solid = cyl(.135,.180,segs=96,z0=.215) | cut(cyl(.302,.6,segs=120,axis=y))

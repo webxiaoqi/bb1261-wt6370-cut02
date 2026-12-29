@@ -1,0 +1,166 @@
+{
+  "master": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "28.000000",
+    "nb_read_frames": "672",
+    "sha256": "2774a33fd7007dabe6cf67b1737011842b3ef1ec997a51c416821e6d165093f3",
+    "bytes": 30683998
+  },
+  "review": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "28.000000",
+    "nb_read_frames": "672",
+    "sha256": "4f0651f6614eaa5da40abeae03088b9debbea6e7c49aaff0a78b6589eaaa8f78",
+    "bytes": 2508597
+  },
+  "sequencer_frames": 672,
+  "shots": {
+    "01": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "0.916667",
+      "nb_read_frames": "22",
+      "sha256": "37b0d52b861f779beb2e740499fa8dc491b0369c30b0c05e6ca3354f7cc7912a",
+      "bytes": 65578,
+      "contact_frames": [
+        1,
+        11,
+        22
+      ]
+    },
+    "02": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "2.333333",
+      "nb_read_frames": "56",
+      "sha256": "7a61805f5afccb344fead04064156e268331a77d871897fbea25cf56833a9773",
+      "bytes": 333615,
+      "contact_frames": [
+        23,
+        50,
+        78
+      ]
+    },
+    "03": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "9.916667",
+      "nb_read_frames": "238",
+      "sha256": "a47e918c084b65bea1c170bef183136cfc97d44beaf591b07ecde2d3c5c6e284",
+      "bytes": 323704,
+      "contact_frames": [
+        79,
+        197,
+        316
+      ]
+    },
+    "04": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "1.375000",
+      "nb_read_frames": "33",
+      "sha256": "9aa5875e21ba31ecbbb64388afe431a5029d3b812cb77ef82596e2863e3fe210",
+      "bytes": 74129,
+      "contact_frames": [
+        317,
+        333,
+        349
+      ]
+    },
+    "05": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "8.458333",
+      "nb_read_frames": "203",
+      "sha256": "427d6de0576d393437cc4bc4edae1773e269a39722ec6678ef5a8a0657b33a67",
+      "bytes": 309970,
+      "contact_frames": [
+        350,
+        451,
+        552
+      ]
+    },
+    "06": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "3.500000",
+      "nb_read_frames": "84",
+      "sha256": "60ad3add7fd1cafd03039ef1bce555cc5e0702b9bd4682f66de0786ddd3c5d64",
+      "bytes": 191952,
+      "contact_frames": [
+        553,
+        594,
+        636
+      ]
+    },
+    "07": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "1.500000",
+      "nb_read_frames": "36",
+      "sha256": "198c78ae47cb28d9ef688d27efb2fc30b58fa022822a61f8f2efeefcae7a605b",
+      "bytes": 32084,
+      "contact_frames": [
+        637,
+        654,
+        672
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "project": "B_Rotor_flow.blend",
+  "sha256": "9b19d6cd46d4192e25d63345968526537b342acbca60fbcf62349864c65feefb",
+  "version": "5.3.1",
+  "scene": "B   /   Rotor and flow   /   CUT02",
+  "objects": 980,
+  "mesh_data": 384,
+  "materials": 17,
+  "armatures": 1,
+  "lights": 0,
+  "linked_libraries": 0,
+  "embedded_images": [
+    "Atelier | panoramic softboxes"
+  ],
+  "unpacked_files": [],
+  "fonts": [],
+  "manual_script_required": false,
+  "screen_code": [],
+  "unresolved_modifiers": [],
+  "broken_drivers": [],
+  "geometry_repairs": [],
+  "invalid_matrix_count": 0,
+  "paths_outside_project": 0,
+  "cache_files_missing": 0,
+  "zero_user_counts": {
+    "objects": 0,
+    "meshes": 0,
+    "materials": 0,
+    "cameras": 0,
+    "actions": 0,
+    "armatures": 0,
+    "textures": 0,
+    "curves": 0,
+    "collections": 0,
+    "node_groups": 0,
+    "images": 0
+  },
+  "render": {
+    "size": [
+      1920,
+      1080
+    ],
+    "scale": 100,
+    "frames": [
+      1,
+      120
+    ],
+    "fps": 24.0,
+    "engine": "CYCLES",
+    "samples": 10,
+    "denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "format": "PNG",
+    "depth": "16",
+    "color_mode": "RGB",
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.2199999988079071,
+    "gamma": 1.0,
+    "path": "//../04_render/B/f_"
+  },
+  "rigid_cached": false,
+  "rigid_bodies": 0,
+  "fluid_modifiers": 8,
+  "distinct_camera_positions": 120,
+  "watch_outside": [],
+  "camera": "Flow  /  traverse",
+  "watch_bounds": [
+    0.35193286431178766,
+    0.6186051435704373,
+    0.07706785659004961,
+    0.9241096053047025
+  ]
+}

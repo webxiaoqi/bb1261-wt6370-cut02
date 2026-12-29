@@ -1,0 +1,37 @@
+{
+  "source_frames": [
+    553,
+    672
+  ],
+  "frames_checked": 120,
+  "grid": [
+    112,
+    112,
+    112
+  ],
+  "cache_directory": "//..\\03_cache\\air",
+  "baked": true,
+  "first_nonzero": 1,
+  "nonzero_frames": 120,
+  "first_downstream_above_one": 20,
+  "num_distinct_densities": 120,
+  "peak_density": 0.7978515625,
+  "max_active_cells": 478055,
+  "max_angle_error_rad": 0.0,
+  "boundaries": 6,
+  "flow": {
+    "velocity_xyz": [
+      0.0,
+      4.5,
+      0.0
+    ],
+    "density": 0.8500000238418579,
+    "temperature": 0.0,
+    "behavior": "INFLOW",
+    "type": "SMOKE",
+    "surface_distance": 0.47999998927116394,
+    "initial_velocity": true
+  },
+  "wind_strength": 1.2000000476837158,
+  "title": "Prescribed rotor motion, passive tracer. Density sums are diagnostics, not a measurement of air mass or energy."
+}

@@ -1,0 +1,44 @@
+{
+  "baked": true,
+  "embedded": true,
+  "release_flag_errors": 0,
+  "parts": 32,
+  "all_using_slider": 32,
+  "substeps": 32,
+  "solver_iterations": 48,
+  "frames": 120,
+  "all_settled": true,
+  "settled_frame_max": 107,
+  "min_radial_reserve_m": 0.004614606182948622,
+  "min_axial_gap_m": -3.4809112548828125e-05,
+  "lower_gap_bound_m": -3.4809112548828125e-05,
+  "max_xy_drift_m": 0.0,
+  "max_tilt_rad": 0.0,
+  "final_gap_abs_max_m": 1.33514404296875e-05,
+  "max_distance_final_m": 1.430511474609375e-05,
+  "max_final_5f_z_range_m": 3.886222839355469e-05,
+  "max_final_tilt_rad": 0.0,
+  "max_first_move_lag_frames": 0,
+  "all_moved": true,
+  "seat_gap_limit_m": 5e-05,
+  "seat_gap_hold_from": 107,
+  "stable_frames": 14,
+  "max_gap_last14_m": 3.4809112548828125e-05,
+  "key_channels": [
+    "rigid_body.kinematic"
+  ],
+  "world_gravity": [
+    0.0,
+    0.0,
+    -9.8100004196167
+  ],
+  "split_impulse": false,
+  "cache_frames": [
+    1,
+    120
+  ],
+  "world_rate": 1.0,
+  "guide_axis_z_min": 1.0,
+  "passive_count": 17,
+  "contact_pads": 192
+}

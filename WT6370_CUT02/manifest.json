@@ -1,0 +1,586 @@
+{
+  "order": "6370",
+  "series": "BB-1261",
+  "version": "CUT02",
+  "name": "风力发电机自动装配",
+  "author": "林记",
+  "production": "Blender 5.3.1, Sculta 0.4.7, AI-assisted scripting, Blender Video Sequence Editor, FFmpeg",
+  "production_tools": {
+    "Blender": "5.3.1",
+    "Sculta": "0.4.7",
+    "external_edit_application": null,
+    "encoding_and_checks": "FFmpeg and ffprobe",
+    "audio": null,
+    "required_online_service": null,
+    "external_font": null,
+    "external_plugin": null
+  },
+  "seconds": 28,
+  "rate": 24,
+  "frame_range": [
+    1,
+    672
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "master": "07_output/WT6370_CUT02_1080p24.mp4",
+  "output": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "28.000000",
+    "nb_read_frames": "672",
+    "sha256": "2774a33fd7007dabe6cf67b1737011842b3ef1ec997a51c416821e6d165093f3",
+    "bytes": 30683998
+  },
+  "edit": "05_edit/WT6370_CUT02.blend",
+  "map": "05_edit/frame_map.csv",
+  "sources": [
+    {
+      "source": "01_project/WT6370.blend",
+      "output_width": 1920,
+      "output_height": 1080,
+      "frame_start": 1,
+      "cropped_at_render": false,
+      "hash": "56f0ddebea27003225e9058dfceb4945016503cd25ed24b7386af3fa372660d2",
+      "missing_images": [],
+      "libraries": 0,
+      "frame_end": 672,
+      "version": "5.3.1",
+      "render_path": "//../04_render/shot_01/f_",
+      "autoexec_required": false,
+      "scene": "6370   /   Northwind   /   Assembly",
+      "render_engine": "CYCLES",
+      "fps": 24.0,
+      "percentage": 100,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "depth": "16",
+      "format": "PNG",
+      "color": "RGB",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.2199999988079071,
+      "gamma": 1.0,
+      "embedded_images": 1,
+      "external_fonts": 0,
+      "broken_drivers": 0,
+      "zero_user_geometry": {
+        "meshes": 0,
+        "objects": 0,
+        "armatures": 0,
+        "materials": 0,
+        "cameras": 0
+      },
+      "samples": 16,
+      "denoising": false,
+      "camera": "A | Continuous orbit",
+      "animated_check": true,
+      "objects": 944
+    },
+    {
+      "source": "01_project/C_Shaft_detail.blend",
+      "output_width": 1920,
+      "output_height": 1080,
+      "frame_start": 317,
+      "cropped_at_render": true,
+      "hash": "a35707dc226ceedb4516346b2082dbe6308e6a6d2b0f0c15e56c62ff6ccea309",
+      "missing_images": [],
+      "libraries": 0,
+      "frame_end": 349,
+      "version": "5.3.1",
+      "render_path": "//../04_render/shaft/f_",
+      "autoexec_required": false,
+      "scene": "shaft   /   Drive shaft detail   /   CUT02",
+      "render_engine": "CYCLES",
+      "fps": 24.0,
+      "percentage": 100,
+      "canvas": [
+        2880,
+        1620
+      ],
+      "depth": "16",
+      "format": "PNG",
+      "color": "RGB",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.2199999988079071,
+      "gamma": 1.0,
+      "embedded_images": 1,
+      "external_fonts": 0,
+      "broken_drivers": 0,
+      "zero_user_geometry": {
+        "meshes": 0,
+        "objects": 0,
+        "armatures": 0,
+        "materials": 0,
+        "cameras": 0
+      },
+      "border_px": [
+        0,
+        270,
+        1920,
+        1350
+      ],
+      "samples": 16,
+      "denoising": false,
+      "camera": "C  /  Matched shaft detail",
+      "animated_check": true,
+      "objects": 944
+    },
+    {
+      "source": "01_project/A_Anchor_seating.blend",
+      "output_width": 1920,
+      "output_height": 1080,
+      "frame_start": 1,
+      "cropped_at_render": false,
+      "hash": "525c3234a438ce22481465245d66b7906ee94218d69bf09773a4370e1062da54",
+      "missing_images": [],
+      "libraries": 0,
+      "frame_end": 120,
+      "version": "5.3.1",
+      "render_path": "//../04_render/A/f_",
+      "autoexec_required": false,
+      "scene": "A   /   Ground contact   /   CUT02",
+      "render_engine": "CYCLES",
+      "fps": 24.0,
+      "percentage": 100,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "depth": "16",
+      "format": "PNG",
+      "color": "RGB",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.2199999988079071,
+      "gamma": 1.0,
+      "embedded_images": 1,
+      "external_fonts": 0,
+      "broken_drivers": 0,
+      "zero_user_geometry": {
+        "meshes": 0,
+        "objects": 0,
+        "armatures": 0,
+        "materials": 0,
+        "cameras": 0
+      },
+      "samples": 12,
+      "denoising": true,
+      "camera": "Assembly  /  guided descent",
+      "animated_check": true,
+      "objects": 504,
+      "bullet_cache_frames": [
+        1,
+        120
+      ]
+    },
+    {
+      "source": "01_project/B_Rotor_flow.blend",
+      "output_width": 1920,
+      "output_height": 1080,
+      "frame_start": 1,
+      "cropped_at_render": false,
+      "hash": "28891901f2d15cb45139d7ebf42ed6c1bd289514d29bb11e077f102de891e82a",
+      "missing_images": [],
+      "libraries": 0,
+      "frame_end": 120,
+      "version": "5.3.1",
+      "render_path": "//../04_render/B/f_",
+      "autoexec_required": false,
+      "scene": "B   /   Rotor and flow   /   CUT02",
+      "render_engine": "CYCLES",
+      "fps": 24.0,
+      "percentage": 100,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "depth": "16",
+      "format": "PNG",
+      "color": "RGB",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.2199999988079071,
+      "gamma": 1.0,
+      "embedded_images": 1,
+      "external_fonts": 0,
+      "broken_drivers": 0,
+      "zero_user_geometry": {
+        "meshes": 0,
+        "objects": 0,
+        "armatures": 0,
+        "materials": 0,
+        "cameras": 0
+      },
+      "samples": 10,
+      "denoising": true,
+      "camera": "Flow  /  traverse",
+      "animated_check": true,
+      "objects": 980,
+      "VDB_count": 120,
+      "gas_grid_max": 112
+    },
+    {
+      "source": "05_edit/WT6370_CUT02.blend",
+      "output_width": 1920,
+      "output_height": 1080,
+      "frame_start": 1,
+      "cropped_at_render": false,
+      "hash": "a289260454803e7ff2444a8606bfcd69d89b90b3061b0d8c967ed77e6d99940d",
+      "missing_images": [],
+      "libraries": 0,
+      "frame_end": 672,
+      "version": "5.3.1",
+      "render_path": "//../04_render/edit/f_",
+      "autoexec_required": false,
+      "scene": "BB1261   /   Assembly and flow   /   CUT02",
+      "render_engine": "Blender VSE",
+      "fps": 24.0,
+      "percentage": 100,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "depth": "16",
+      "format": "PNG",
+      "color": "RGB",
+      "view_transform": "Standard",
+      "look": "None",
+      "exposure": 0.0,
+      "gamma": 1.0,
+      "embedded_images": 0,
+      "external_fonts": 0,
+      "broken_drivers": 0,
+      "zero_user_geometry": {
+        "meshes": 0,
+        "objects": 0,
+        "armatures": 0,
+        "materials": 0,
+        "cameras": 0
+      },
+      "source_color": "sRGB",
+      "dither": 0.0,
+      "sections": [
+        {
+          "name": "01  /  Plate",
+          "first": 1,
+          "last": 22,
+          "channel": 1
+        },
+        {
+          "name": "02  /  Gravity",
+          "first": 23,
+          "last": 78,
+          "channel": 2
+        },
+        {
+          "name": "03  /  Rise",
+          "first": 79,
+          "last": 316,
+          "channel": 1
+        },
+        {
+          "name": "04  /  Shaft",
+          "first": 317,
+          "last": 349,
+          "channel": 3
+        },
+        {
+          "name": "05  /  Rotor",
+          "first": 350,
+          "last": 552,
+          "channel": 1
+        },
+        {
+          "name": "06  /  Trace",
+          "first": 553,
+          "last": 636,
+          "channel": 4
+        },
+        {
+          "name": "07  /  Whole",
+          "first": 637,
+          "last": 672,
+          "channel": 1
+        }
+      ],
+      "file_references": 672
+    }
+  ],
+  "shots": [
+    {
+      "shot": "01",
+      "start": "1",
+      "end": "22",
+      "frames": "22",
+      "fps": "24",
+      "action": "地脚法兰下落",
+      "source": "01_project/WT6370.blend",
+      "camera": "A | Continuous orbit",
+      "seq": "04_render/shot_01/f_####.png",
+      "source_first": "1",
+      "source_last": "22",
+      "step": "1",
+      "edit": "Native 1920x1080, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S01/f_####.png",
+      "same_frame": "08_preview/shots/S01_check.png",
+      "preview": "08_preview/shots/S01.mp4",
+      "contact": "08_preview/shots/S01.png"
+    },
+    {
+      "shot": "02",
+      "start": "23",
+      "end": "78",
+      "frames": "56",
+      "fps": "24",
+      "action": "导向下落与接触",
+      "source": "01_project/A_Anchor_seating.blend",
+      "camera": "Assembly  /  guided descent",
+      "seq": "04_render/A/f_####.png",
+      "source_first": "4",
+      "source_last": "114",
+      "step": "2",
+      "edit": "Native 1920x1080, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S02/f_####.png",
+      "same_frame": "08_preview/shots/S02_check.png",
+      "preview": "08_preview/shots/S02.mp4",
+      "contact": "08_preview/shots/S02.png"
+    },
+    {
+      "shot": "03",
+      "start": "79",
+      "end": "316",
+      "frames": "238",
+      "fps": "24",
+      "action": "塔段上升、机舱与传动件组装",
+      "source": "01_project/WT6370.blend",
+      "camera": "A | Continuous orbit",
+      "seq": "04_render/shot_01/f_####.png",
+      "source_first": "79",
+      "source_last": "316",
+      "step": "1",
+      "edit": "Native 1920x1080, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S03/f_####.png",
+      "same_frame": "08_preview/shots/S03_check.png",
+      "preview": "08_preview/shots/S03.mp4",
+      "contact": "08_preview/shots/S03.png"
+    },
+    {
+      "shot": "04",
+      "start": "317",
+      "end": "349",
+      "frames": "33",
+      "fps": "24",
+      "action": "传动轴穿入支承特写",
+      "source": "01_project/C_Shaft_detail.blend",
+      "camera": "C  /  Matched shaft detail",
+      "seq": "04_render/shaft/f_####.png",
+      "source_first": "317",
+      "source_last": "349",
+      "step": "1",
+      "edit": "Native 1920x1080 render border, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S04/f_####.png",
+      "same_frame": "08_preview/shots/S04_check.png",
+      "preview": "08_preview/shots/S04.mp4",
+      "contact": "08_preview/shots/S04.png"
+    },
+    {
+      "shot": "05",
+      "start": "350",
+      "end": "552",
+      "frames": "203",
+      "fps": "24",
+      "action": "机舱闭合、叶根与三叶片、整流罩",
+      "source": "01_project/WT6370.blend",
+      "camera": "A | Continuous orbit",
+      "seq": "04_render/shot_01/f_####.png",
+      "source_first": "350",
+      "source_last": "552",
+      "step": "1",
+      "edit": "Native 1920x1080, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S05/f_####.png",
+      "same_frame": "08_preview/shots/S05_check.png",
+      "preview": "08_preview/shots/S05.mp4",
+      "contact": "08_preview/shots/S05.png"
+    },
+    {
+      "shot": "06",
+      "start": "553",
+      "end": "636",
+      "frames": "84",
+      "fps": "24",
+      "action": "示踪气体越过旋转叶轮",
+      "source": "01_project/B_Rotor_flow.blend",
+      "camera": "Flow  /  traverse",
+      "seq": "04_render/B/f_####.png",
+      "source_first": "1",
+      "source_last": "84",
+      "step": "1",
+      "edit": "Native 1920x1080, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S06/f_####.png",
+      "same_frame": "08_preview/shots/S06_check.png",
+      "preview": "08_preview/shots/S06.mp4",
+      "contact": "08_preview/shots/S06.png"
+    },
+    {
+      "shot": "07",
+      "start": "637",
+      "end": "672",
+      "frames": "36",
+      "fps": "24",
+      "action": "整机运转全景",
+      "source": "01_project/WT6370.blend",
+      "camera": "A | Continuous orbit",
+      "seq": "04_render/shot_01/f_####.png",
+      "source_first": "637",
+      "source_last": "672",
+      "step": "1",
+      "edit": "Native 1920x1080, 1:1",
+      "transition": "cut",
+      "output": "04_render/edit/S07/f_####.png",
+      "same_frame": "08_preview/shots/S07_check.png",
+      "preview": "08_preview/shots/S07.mp4",
+      "contact": "08_preview/shots/S07.png"
+    }
+  ],
+  "render": {
+    "shot_01": {
+      "res": [
+        1920,
+        1080
+      ],
+      "count": 672,
+      "samples": 16,
+      "used": 499
+    },
+    "A": {
+      "res": [
+        1920,
+        1080
+      ],
+      "count": 120,
+      "samples": 12,
+      "used": 56
+    },
+    "B": {
+      "res": [
+        1920,
+        1080
+      ],
+      "count": 120,
+      "samples": 10,
+      "used": 84
+    },
+    "shaft": {
+      "res": [
+        1920,
+        1080
+      ],
+      "count": 33,
+      "samples": 16,
+      "used": 33,
+      "film": [
+        2880,
+        1620
+      ],
+      "render_border_px": [
+        0,
+        270,
+        1920,
+        1350
+      ]
+    },
+    "edit": {
+      "res": [
+        1920,
+        1080
+      ],
+      "count": 672,
+      "sequencer": "Standard sRGB",
+      "location": "04_render/edit/S01 ... S07"
+    },
+    "depth": "RGB 16-bit PNG",
+    "scene_color": "AgX - Medium High Contrast",
+    "camera_count": 4,
+    "editorial_sections": 7,
+    "total_png_frames": 1617,
+    "resampled_in_edit": false
+  },
+  "cache": {
+    "A": "Bullet cache in 01_project/A_Anchor_seating.blend, frames 1..120",
+    "B": "03_cache/air, 120 VDB + 120 configuration files",
+    "rigid_parameters": "02_assets/rigid_body.csv",
+    "sliders": "02_assets/A_sliders.csv",
+    "gas_parameters": "02_assets/fluid.csv",
+    "gas_boundary_motion": "02_assets/source_motion.csv",
+    "rigid_scope": "Axial guided contact, no thread or pre-load model",
+    "gas_scope": "112^3 visual tracer affected by prescribed rotor motion, no reverse torque or power prediction"
+  },
+  "transforms": {
+    "A": "4,6,...,114 at 24fps",
+    "B": "1..84 at 24fps corresponding to source 553..636",
+    "shot_01": "1:1, continuous assembly camera, four selected ranges",
+    "shaft": "1:1 render region of a denser virtual camera film, same assembly mechanism"
+  },
+  "validation": {
+    "media": "08_preview/checks/edit_media.json",
+    "same_frame": "08_preview/checks/seven_sections.json",
+    "edit_source": "08_preview/checks/edit_match.csv",
+    "assembly": "08_preview/checks/R05",
+    "A": "08_preview/checks/A_check.json",
+    "B": "08_preview/checks/B_check.json",
+    "motion": "08_preview/checks/drive_probe.json",
+    "new_renders": "08_preview/checks/native_renders.csv",
+    "clean_from_native": "08_preview/checks/clean_run.json",
+    "replay_rgb48_matches": 14,
+    "cross_device": "New edit tested locally in an independent folder only. No second physical host claimed."
+  },
+  "rights": {
+    "statement": "02_assets/rights/创作与权属.md",
+    "credit": "林记",
+    "third_party": "02_assets/rights/第三方内容清单.csv",
+    "tools": "02_assets/rights/工具说明.csv",
+    "third_party_content_count": 0,
+    "third_party_license_evidence": [],
+    "signed_attachment_included": false,
+    "scope": "授权与署名以原订单实际约定和签署文件为准。原签署页不适用于此公开副本的文件摘要。"
+  },
+  "drive": {
+    "root_bones": 1,
+    "bone": "DRIVE",
+    "armature": "RIG | Drive",
+    "verified_scenes": [
+      "WT6370.blend",
+      "B_Rotor_flow.blend"
+    ],
+    "verified_perturbation": "08_preview/checks/drive_probe.json",
+    "motion": "08_preview/checks/drive_motion.csv"
+  },
+  "inventory": "SHA256SUMS.txt",
+  "source_hashes": "02_assets/sources.csv",
+  "audio": null,
+  "distribution": {
+    "release": "cut02-public.1",
+    "repository": "webxiaoqi/bb1261-wt6370-cut02",
+    "purpose": "公开核验用技术副本。工程清理了本机路径，剪辑按原始映射重建。原片及全部帧、气流缓存不变。",
+    "private_attachments_included": false,
+    "reproduction": "先完整还原 Release。原始生产记录内的历史摘要保留，当前文件以 SHA256SUMS.txt 为准。"
+  }
+}

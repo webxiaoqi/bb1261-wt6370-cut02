@@ -1,0 +1,15 @@
+{
+  "blend_sha256": "b7f060874245db5d82a71575a79813cb4bd42677a4bc837904115a2e85a8f957",
+  "blender": "5.3.1",
+  "samples": 16,
+  "mode": "CYCLES",
+  "quality": "full",
+  "res": [
+    1920,
+    1080
+  ],
+  "png_depth": 16,
+  "rate": 24,
+  "start": 1,
+  "end": 672
+}

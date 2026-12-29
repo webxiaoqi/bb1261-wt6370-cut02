@@ -1,0 +1,124 @@
+{
+  "sha256": "b7f060874245db5d82a71575a79813cb4bd42677a4bc837904115a2e85a8f957",
+  "frame_count": 672,
+  "rigid_parts": 895,
+  "moving_modules": 60,
+  "minimum_overlap_BU": 0.0001,
+  "triangle_pair_queries": 26880,
+  "updated_transforms": 61577,
+  "scope": "Inter-module triangles on integer frames. Coplanar and touching faces can register. Excludes floor, sky, and parts on the same module. This is a screen, not a mechanical certification.",
+  "pairs": [
+    {
+      "components": [
+        "Drive shaft",
+        "Hub bearing"
+      ],
+      "modules": [
+        "Drive shaft",
+        "Hub core"
+      ],
+      "intervals": [
+        [
+          399,
+          672
+        ]
+      ]
+    },
+    {
+      "components": [
+        "Hub bearing",
+        "Root saddle"
+      ],
+      "modules": [
+        "Hub core",
+        "Blade root 1"
+      ],
+      "intervals": [
+        [
+          429,
+          672
+        ]
+      ]
+    },
+    {
+      "components": [
+        "Hub bearing",
+        "Root saddle.001"
+      ],
+      "modules": [
+        "Hub core",
+        "Blade root 2"
+      ],
+      "intervals": [
+        [
+          441,
+          672
+        ]
+      ]
+    },
+    {
+      "components": [
+        "Root saddle",
+        "Pitch seat"
+      ],
+      "modules": [
+        "Blade root 1",
+        "Pitch collar 1"
+      ],
+      "intervals": [
+        [
+          443,
+          672
+        ]
+      ]
+    },
+    {
+      "components": [
+        "Hub bearing",
+        "Root saddle.002"
+      ],
+      "modules": [
+        "Hub core",
+        "Blade root 3"
+      ],
+      "intervals": [
+        [
+          453,
+          672
+        ]
+      ]
+    },
+    {
+      "components": [
+        "Root saddle.001",
+        "Pitch seat.001"
+      ],
+      "modules": [
+        "Blade root 2",
+        "Pitch collar 2"
+      ],
+      "intervals": [
+        [
+          455,
+          672
+        ]
+      ]
+    },
+    {
+      "components": [
+        "Root saddle.002",
+        "Pitch seat.002"
+      ],
+      "modules": [
+        "Blade root 3",
+        "Pitch collar 3"
+      ],
+      "intervals": [
+        [
+          467,
+          672
+        ]
+      ]
+    }
+  ]
+}

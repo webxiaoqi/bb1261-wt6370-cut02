@@ -1,0 +1,38 @@
+{
+  "same_content_files": 2038,
+  "changed_files_excluding_ledger": [
+    "01_project/A_Anchor_seating.blend",
+    "01_project/B_Rotor_flow.blend",
+    "01_project/C_Shaft_detail.blend",
+    "01_project/WT6370.blend",
+    "02_assets/rights/创作与权属.md",
+    "02_assets/sources.csv",
+    "05_edit/WT6370_CUT02.blend",
+    "05_edit/verify_files.py",
+    "README.md",
+    "manifest.json"
+  ],
+  "all_renders_and_caches_identical": true,
+  "changed_blend_hashes": {
+    "01_project/WT6370.blend": "56f0ddebea27003225e9058dfceb4945016503cd25ed24b7386af3fa372660d2",
+    "01_project/C_Shaft_detail.blend": "a35707dc226ceedb4516346b2082dbe6308e6a6d2b0f0c15e56c62ff6ccea309",
+    "01_project/A_Anchor_seating.blend": "525c3234a438ce22481465245d66b7906ee94218d69bf09773a4370e1062da54",
+    "01_project/B_Rotor_flow.blend": "28891901f2d15cb45139d7ebf42ed6c1bd289514d29bb11e077f102de891e82a",
+    "05_edit/WT6370_CUT02.blend": "a289260454803e7ff2444a8606bfcd69d89b90b3061b0d8c967ed77e6d99940d"
+  },
+  "ledger_sha256": "ab7717c92b9e1c5e4c09b4438e944482a6f98f2b9f1c86630d026dba194c5326",
+  "master": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "28.000000",
+    "nb_read_frames": "672",
+    "sha256": "2774a33fd7007dabe6cf67b1737011842b3ef1ec997a51c416821e6d165093f3",
+    "bytes": 30683998
+  }
+}

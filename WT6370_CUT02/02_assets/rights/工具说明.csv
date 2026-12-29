@@ -1,0 +1,9 @@
+工具,用途,本包是否分发软件或外部运行库,查看时是否需要
+Blender 5.3.1,可编辑场景和动力学求解及渲染,否,打开工程推荐约定版本
+Blender 内置 Bullet,垫片和螺母重力装配,否,随 Blender 提供
+Blender 内置 Mantaflow 及 OpenVDB,示踪气体求解和缓存读写,否,随 Blender 提供
+Blender 内置 Open Image Denoise,Cycles 画面降噪,否,随 Blender 提供
+Sculta 0.4.7,主工程部分几何的程序化造型,否,查看补件无需 Sculta
+AI 编程辅助,程序化制作与核验,否,无需在线服务
+FFmpeg 及 ffprobe,编码与媒体检查,否,只在重新编码或做媒体核查时使用
+Python,数据表整理和工具脚本,否,打开和渲染不需要运行脚本

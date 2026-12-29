@@ -1,0 +1,6 @@
+WT6370_CUT02/03_cache/**/*.vdb
+WT6370_CUT02/03_cache/**/*.uni
+WT6370_CUT02/04_render/**/*.png
+*.blend1
+__pycache__/
+.public-downloads/

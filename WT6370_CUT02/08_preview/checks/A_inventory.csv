@@ -1,0 +1,505 @@
+﻿object,type,parent,hide_render,collection,materials,modifiers,action,drivers
+Anchor land,MESH,Anchor plate,False,02   /   Anchors and torquing,04 / Bright nickel,,,0
+Anchor plate,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 01,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 02,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 03,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 04,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 05,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 06,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 07,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 08,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 09,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 10,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 11,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 12,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 13,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 14,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 15,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Anchor stud 16,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Assembly  /  guided descent,CAMERA,,False,90   /   Camera path,,,Assembly  /  guided descentAction,0
+Assembly  /  guided descent  /  Gaze,EMPTY,,False,90   /   Camera path,,,Assembly  /  guided descent  /  GazeAction,0
+Bezel underside,MESH,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Concrete bearing cap,MESH,Stage origin,False,02   /   Anchors and torquing,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,,0
+Dial face,MESH,Stage origin,False,01   /   Studio plinth,12 / Blue carbon,BEVEL | WEIGHTED_NORMAL,,0
+Infinity floor,MESH,,False,01   /   Studio plinth,Twilight | infinity sweep,,,0
+Inner register,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Keeper 01,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 01Action,0
+Keeper 02,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 02Action,0
+Keeper 03,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 03Action,0
+Keeper 04,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 04Action,0
+Keeper 05,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 05Action,0
+Keeper 06,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 06Action,0
+Keeper 07,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 07Action,0
+Keeper 08,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 08Action,0
+Keeper 09,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 09Action,0
+Keeper 10,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 10Action,0
+Keeper 11,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 11Action,0
+Keeper 12,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 12Action,0
+Keeper 13,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 13Action,0
+Keeper 14,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 14Action,0
+Keeper 15,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 15Action,0
+Keeper 16,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,05 / Gunmetal,BEVEL | WEIGHTED_NORMAL,Keeper 16Action,0
+Light guide,MESH,Stage origin,False,01   /   Studio plinth,13 / Ice beacon,BEVEL | WEIGHTED_NORMAL,,0
+Milled bezel,MESH,Stage origin,False,01   /   Studio plinth,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+N01   /   01,MESH,Torque nut 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N01   /   02,MESH,Torque nut 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N01   /   03,MESH,Torque nut 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N01   /   04,MESH,Torque nut 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N01   /   05,MESH,Torque nut 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N01   /   06,MESH,Torque nut 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N02   /   01,MESH,Torque nut 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N02   /   02,MESH,Torque nut 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N02   /   03,MESH,Torque nut 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N02   /   04,MESH,Torque nut 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N02   /   05,MESH,Torque nut 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N02   /   06,MESH,Torque nut 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N03   /   01,MESH,Torque nut 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N03   /   02,MESH,Torque nut 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N03   /   03,MESH,Torque nut 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N03   /   04,MESH,Torque nut 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N03   /   05,MESH,Torque nut 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N03   /   06,MESH,Torque nut 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N04   /   01,MESH,Torque nut 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N04   /   02,MESH,Torque nut 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N04   /   03,MESH,Torque nut 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N04   /   04,MESH,Torque nut 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N04   /   05,MESH,Torque nut 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N04   /   06,MESH,Torque nut 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N05   /   01,MESH,Torque nut 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N05   /   02,MESH,Torque nut 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N05   /   03,MESH,Torque nut 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N05   /   04,MESH,Torque nut 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N05   /   05,MESH,Torque nut 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N05   /   06,MESH,Torque nut 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N06   /   01,MESH,Torque nut 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N06   /   02,MESH,Torque nut 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N06   /   03,MESH,Torque nut 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N06   /   04,MESH,Torque nut 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N06   /   05,MESH,Torque nut 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N06   /   06,MESH,Torque nut 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N07   /   01,MESH,Torque nut 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N07   /   02,MESH,Torque nut 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N07   /   03,MESH,Torque nut 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N07   /   04,MESH,Torque nut 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N07   /   05,MESH,Torque nut 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N07   /   06,MESH,Torque nut 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N08   /   01,MESH,Torque nut 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N08   /   02,MESH,Torque nut 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N08   /   03,MESH,Torque nut 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N08   /   04,MESH,Torque nut 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N08   /   05,MESH,Torque nut 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N08   /   06,MESH,Torque nut 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N09   /   01,MESH,Torque nut 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N09   /   02,MESH,Torque nut 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N09   /   03,MESH,Torque nut 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N09   /   04,MESH,Torque nut 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N09   /   05,MESH,Torque nut 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N09   /   06,MESH,Torque nut 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N10   /   01,MESH,Torque nut 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N10   /   02,MESH,Torque nut 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N10   /   03,MESH,Torque nut 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N10   /   04,MESH,Torque nut 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N10   /   05,MESH,Torque nut 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N10   /   06,MESH,Torque nut 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N11   /   01,MESH,Torque nut 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N11   /   02,MESH,Torque nut 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N11   /   03,MESH,Torque nut 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N11   /   04,MESH,Torque nut 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N11   /   05,MESH,Torque nut 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N11   /   06,MESH,Torque nut 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N12   /   01,MESH,Torque nut 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N12   /   02,MESH,Torque nut 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N12   /   03,MESH,Torque nut 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N12   /   04,MESH,Torque nut 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N12   /   05,MESH,Torque nut 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N12   /   06,MESH,Torque nut 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N13   /   01,MESH,Torque nut 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N13   /   02,MESH,Torque nut 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N13   /   03,MESH,Torque nut 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N13   /   04,MESH,Torque nut 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N13   /   05,MESH,Torque nut 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N13   /   06,MESH,Torque nut 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N14   /   01,MESH,Torque nut 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N14   /   02,MESH,Torque nut 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N14   /   03,MESH,Torque nut 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N14   /   04,MESH,Torque nut 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N14   /   05,MESH,Torque nut 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N14   /   06,MESH,Torque nut 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N15   /   01,MESH,Torque nut 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N15   /   02,MESH,Torque nut 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N15   /   03,MESH,Torque nut 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N15   /   04,MESH,Torque nut 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N15   /   05,MESH,Torque nut 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N15   /   06,MESH,Torque nut 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N16   /   01,MESH,Torque nut 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N16   /   02,MESH,Torque nut 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N16   /   03,MESH,Torque nut 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N16   /   04,MESH,Torque nut 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N16   /   05,MESH,Torque nut 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+N16   /   06,MESH,Torque nut 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+Nut crown,MESH,Torque nut 01,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.001,MESH,Torque nut 02,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.002,MESH,Torque nut 03,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.003,MESH,Torque nut 04,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.004,MESH,Torque nut 05,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.005,MESH,Torque nut 06,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.006,MESH,Torque nut 07,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.007,MESH,Torque nut 08,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.008,MESH,Torque nut 09,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.009,MESH,Torque nut 10,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.010,MESH,Torque nut 11,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.011,MESH,Torque nut 12,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.012,MESH,Torque nut 13,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.013,MESH,Torque nut 14,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.014,MESH,Torque nut 15,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Nut crown.015,MESH,Torque nut 16,False,02   /   Anchors and torquing,04 / Bright nickel,BEVEL | WEIGHTED_NORMAL,,0
+Outer register,MESH,Stage origin,False,01   /   Studio plinth,03 / Satin stainless,,,0
+Perimeter index,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.001,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.002,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.003,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.004,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.005,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.006,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.007,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.008,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.009,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.010,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.011,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.012,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.013,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.014,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.015,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.016,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.017,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.018,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.019,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.020,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.021,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.022,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.023,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.024,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.025,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.026,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.027,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.028,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.029,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.030,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.031,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.032,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.033,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.034,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.035,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.036,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.037,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.038,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.039,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.040,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.041,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.042,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.043,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.044,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.045,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.046,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.047,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.048,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.049,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.050,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.051,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.052,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.053,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.054,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.055,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.056,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.057,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.058,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.059,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.060,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.061,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.062,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.063,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.064,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.065,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.066,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.067,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.068,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.069,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.070,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.071,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.072,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.073,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.074,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.075,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.076,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.077,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.078,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.079,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.080,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.081,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.082,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.083,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.084,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.085,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.086,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.087,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.088,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.089,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.090,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.091,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.092,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.093,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.094,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.095,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.096,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.097,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.098,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.099,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.100,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.101,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.102,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.103,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.104,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.105,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.106,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.107,MESH,Stage origin,False,01   /   Studio plinth,15 / White ceramic inlay,,,0
+Perimeter index.108,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.109,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.110,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.111,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.112,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.113,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.114,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.115,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.116,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.117,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.118,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Perimeter index.119,MESH,Stage origin,False,01   /   Studio plinth,08 / Turquoise,,,0
+Pilot inset,MESH,Stage origin,False,02   /   Anchors and torquing,06 / Elastomer,,,0
+Pilot recess,MESH,Anchor plate,False,02   /   Anchors and torquing,07 / North sea enamel,BEVEL | WEIGHTED_NORMAL,,0
+Recessed foot,MESH,Stage origin,False,01   /   Studio plinth,06 / Elastomer,BEVEL | WEIGHTED_NORMAL,,0
+Registration arrow,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Registration arrow.001,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Registration arrow.002,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Registration arrow.003,CURVE,Stage origin,False,01   /   Studio plinth,09 / Anodised brass,,,0
+Rim hairline,MESH,Stage origin,False,01   /   Studio plinth,04 / Bright nickel,,,0
+Segmented race,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.001,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.002,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.003,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.004,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.005,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.006,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Segmented race.007,CURVE,Stage origin,False,01   /   Studio plinth,05 / Gunmetal,,,0
+Sill,MESH,Anchor plate,False,02   /   Anchors and torquing,07 / North sea enamel,,,0
+Sky vault,MESH,,False,01   /   Studio plinth,Twilight | infinity sweep,,,0
+Slide  /  Keeper 01,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 02,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 03,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 04,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 05,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 06,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 07,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 08,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 09,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 10,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 11,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 12,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 13,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 14,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 15,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Keeper 16,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 01,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 02,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 03,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 04,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 05,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 06,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 07,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 08,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 09,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 10,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 11,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 12,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 13,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 14,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 15,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Slide  /  Torque nut 16,EMPTY,,False,80   /   Slider guides / RigidBodyConstraints,,,,0
+Socket trace,MESH,Stage origin,False,01   /   Studio plinth,03 / Satin stainless,,,0
+Stage origin,EMPTY,,False,01   /   Studio plinth,,,,0
+Thread crest,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.001,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.002,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.003,MESH,Anchor stud 01,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.004,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.005,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.006,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.007,MESH,Anchor stud 02,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.008,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.009,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.010,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.011,MESH,Anchor stud 03,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.012,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.013,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.014,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.015,MESH,Anchor stud 04,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.016,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.017,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.018,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.019,MESH,Anchor stud 05,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.020,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.021,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.022,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.023,MESH,Anchor stud 06,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.024,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.025,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.026,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.027,MESH,Anchor stud 07,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.028,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.029,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.030,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.031,MESH,Anchor stud 08,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.032,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.033,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.034,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.035,MESH,Anchor stud 09,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.036,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.037,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.038,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.039,MESH,Anchor stud 10,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.040,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.041,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.042,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.043,MESH,Anchor stud 11,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.044,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.045,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.046,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.047,MESH,Anchor stud 12,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.048,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.049,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.050,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.051,MESH,Anchor stud 13,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.052,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.053,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.054,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.055,MESH,Anchor stud 14,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.056,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.057,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.058,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.059,MESH,Anchor stud 15,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.060,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.061,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.062,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Thread crest.063,MESH,Anchor stud 16,False,02   /   Anchors and torquing,03 / Satin stainless,BEVEL | WEIGHTED_NORMAL,,0
+Torque nut 01,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 01Action,0
+Torque nut 02,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 02Action,0
+Torque nut 03,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 03Action,0
+Torque nut 04,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 04Action,0
+Torque nut 05,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 05Action,0
+Torque nut 06,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 06Action,0
+Torque nut 07,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 07Action,0
+Torque nut 08,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 08Action,0
+Torque nut 09,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 09Action,0
+Torque nut 10,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 10Action,0
+Torque nut 11,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 11Action,0
+Torque nut 12,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 12Action,0
+Torque nut 13,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 13Action,0
+Torque nut 14,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 14Action,0
+Torque nut 15,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 15Action,0
+Torque nut 16,MESH,,False,02   /   Anchors and torquing / RigidBodyWorld,09 / Anodised brass,BEVEL | WEIGHTED_NORMAL,Torque nut 16Action,0
+W01   /   01,MESH,Keeper 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W01   /   02,MESH,Keeper 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W01   /   03,MESH,Keeper 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W01   /   04,MESH,Keeper 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W01   /   05,MESH,Keeper 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W01   /   06,MESH,Keeper 01,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W02   /   01,MESH,Keeper 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W02   /   02,MESH,Keeper 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W02   /   03,MESH,Keeper 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W02   /   04,MESH,Keeper 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W02   /   05,MESH,Keeper 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W02   /   06,MESH,Keeper 02,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W03   /   01,MESH,Keeper 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W03   /   02,MESH,Keeper 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W03   /   03,MESH,Keeper 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W03   /   04,MESH,Keeper 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W03   /   05,MESH,Keeper 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W03   /   06,MESH,Keeper 03,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W04   /   01,MESH,Keeper 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W04   /   02,MESH,Keeper 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W04   /   03,MESH,Keeper 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W04   /   04,MESH,Keeper 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W04   /   05,MESH,Keeper 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W04   /   06,MESH,Keeper 04,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W05   /   01,MESH,Keeper 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W05   /   02,MESH,Keeper 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W05   /   03,MESH,Keeper 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W05   /   04,MESH,Keeper 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W05   /   05,MESH,Keeper 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W05   /   06,MESH,Keeper 05,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W06   /   01,MESH,Keeper 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W06   /   02,MESH,Keeper 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W06   /   03,MESH,Keeper 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W06   /   04,MESH,Keeper 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W06   /   05,MESH,Keeper 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W06   /   06,MESH,Keeper 06,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W07   /   01,MESH,Keeper 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W07   /   02,MESH,Keeper 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W07   /   03,MESH,Keeper 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W07   /   04,MESH,Keeper 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W07   /   05,MESH,Keeper 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W07   /   06,MESH,Keeper 07,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W08   /   01,MESH,Keeper 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W08   /   02,MESH,Keeper 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W08   /   03,MESH,Keeper 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W08   /   04,MESH,Keeper 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W08   /   05,MESH,Keeper 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W08   /   06,MESH,Keeper 08,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W09   /   01,MESH,Keeper 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W09   /   02,MESH,Keeper 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W09   /   03,MESH,Keeper 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W09   /   04,MESH,Keeper 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W09   /   05,MESH,Keeper 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W09   /   06,MESH,Keeper 09,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W10   /   01,MESH,Keeper 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W10   /   02,MESH,Keeper 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W10   /   03,MESH,Keeper 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W10   /   04,MESH,Keeper 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W10   /   05,MESH,Keeper 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W10   /   06,MESH,Keeper 10,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W11   /   01,MESH,Keeper 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W11   /   02,MESH,Keeper 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W11   /   03,MESH,Keeper 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W11   /   04,MESH,Keeper 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W11   /   05,MESH,Keeper 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W11   /   06,MESH,Keeper 11,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W12   /   01,MESH,Keeper 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W12   /   02,MESH,Keeper 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W12   /   03,MESH,Keeper 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W12   /   04,MESH,Keeper 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W12   /   05,MESH,Keeper 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W12   /   06,MESH,Keeper 12,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W13   /   01,MESH,Keeper 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W13   /   02,MESH,Keeper 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W13   /   03,MESH,Keeper 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W13   /   04,MESH,Keeper 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W13   /   05,MESH,Keeper 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W13   /   06,MESH,Keeper 13,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W14   /   01,MESH,Keeper 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W14   /   02,MESH,Keeper 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W14   /   03,MESH,Keeper 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W14   /   04,MESH,Keeper 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W14   /   05,MESH,Keeper 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W14   /   06,MESH,Keeper 14,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W15   /   01,MESH,Keeper 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W15   /   02,MESH,Keeper 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W15   /   03,MESH,Keeper 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W15   /   04,MESH,Keeper 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W15   /   05,MESH,Keeper 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W15   /   06,MESH,Keeper 15,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W16   /   01,MESH,Keeper 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W16   /   02,MESH,Keeper 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W16   /   03,MESH,Keeper 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W16   /   04,MESH,Keeper 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W16   /   05,MESH,Keeper 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0
+W16   /   06,MESH,Keeper 16,True,81   /   Annular convex sectors / RigidBodyWorld,,,,0

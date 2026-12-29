@@ -1,0 +1,33 @@
+﻿constraint,stud,part,type,limit_on_local_X,disable_collisions,override_iterations,iterations,axis_x,axis_y,axis_z
+Slide  /  Keeper 01,Anchor stud 01,Keeper 01,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 02,Anchor stud 02,Keeper 02,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 03,Anchor stud 03,Keeper 03,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 04,Anchor stud 04,Keeper 04,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 05,Anchor stud 05,Keeper 05,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 06,Anchor stud 06,Keeper 06,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 07,Anchor stud 07,Keeper 07,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 08,Anchor stud 08,Keeper 08,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 09,Anchor stud 09,Keeper 09,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 10,Anchor stud 10,Keeper 10,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 11,Anchor stud 11,Keeper 11,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 12,Anchor stud 12,Keeper 12,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 13,Anchor stud 13,Keeper 13,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 14,Anchor stud 14,Keeper 14,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 15,Anchor stud 15,Keeper 15,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Keeper 16,Anchor stud 16,Keeper 16,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 01,Anchor stud 01,Torque nut 01,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 02,Anchor stud 02,Torque nut 02,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 03,Anchor stud 03,Torque nut 03,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 04,Anchor stud 04,Torque nut 04,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 05,Anchor stud 05,Torque nut 05,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 06,Anchor stud 06,Torque nut 06,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 07,Anchor stud 07,Torque nut 07,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 08,Anchor stud 08,Torque nut 08,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 09,Anchor stud 09,Torque nut 09,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 10,Anchor stud 10,Torque nut 10,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 11,Anchor stud 11,Torque nut 11,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 12,Anchor stud 12,Torque nut 12,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 13,Anchor stud 13,Torque nut 13,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 14,Anchor stud 14,Torque nut 14,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 15,Anchor stud 15,Torque nut 15,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0
+Slide  /  Torque nut 16,Anchor stud 16,Torque nut 16,SLIDER,False,False,True,64,-4.371138828673793e-08,0.0,1.0

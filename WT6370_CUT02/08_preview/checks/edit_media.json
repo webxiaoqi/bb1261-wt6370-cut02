@@ -1,0 +1,14 @@
+{
+  "decodable_video_frames": 672,
+  "even_timestamps_at_24fps": true,
+  "min_average_luma_8bit": 36.066440972222225,
+  "max_average_luma_8bit": 109.49869791666667,
+  "min_consecutive_luma_change": 0.4133159816265106,
+  "max_consecutive_luma_change": 53.1326904296875,
+  "largest_change_at": 553,
+  "duplicates": 0,
+  "ssim_method": "FFmpeg all channels, BT.709 matrix conversion from sequence to limited-range yuv420p before comparing to H.264. Not a perceptual acceptance score.",
+  "average_ssim": 0.9959340625,
+  "lowest_ssim": 0.990955,
+  "lowest_ssim_frame": 348
+}

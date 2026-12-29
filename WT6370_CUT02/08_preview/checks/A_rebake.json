@@ -1,0 +1,14 @@
+{
+  "mode": "A",
+  "original_sha256": "fe0d57fab880e139b2538de5a5dcedaec9ef7c3d897175e50f544846415f9bfa",
+  "rebaked_sha256": "78f82ed53baf083e44c4e2e8bfa7f336c19942bb7f99aae18de262c2f787d81a",
+  "seconds": 18.503929700003937,
+  "frames": 120,
+  "disabled_control_obstacles": [],
+  "A_sliders.csv_byte_equal": true,
+  "rigid_body.csv_byte_equal": true,
+  "A_motion.csv_byte_equal": true,
+  "A_contacts.csv_byte_equal": true,
+  "track_count": 3840,
+  "max_rebake_displacement_m": 0.0
+}

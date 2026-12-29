@@ -1,0 +1,131 @@
+{
+  "scope": "Blender edit vs separate instance loading same edit and exporting selected frames, comparing decoded 16-bit RGB. Top row from full render and bottom row from still re-export.",
+  "samples": [
+    {
+      "shot": "01",
+      "frame": 1,
+      "rgb48_sha256": "fcc3069f98d4939c6687fb1309a5b7c5505cfd52d2a59241a09d3486fba13185",
+      "identical": true
+    },
+    {
+      "shot": "01",
+      "frame": 11,
+      "rgb48_sha256": "96acc0cb0e1f28afbba062173fdb27def092fd5e5dae614ccc8f734df46163ce",
+      "identical": true
+    },
+    {
+      "shot": "01",
+      "frame": 22,
+      "rgb48_sha256": "da264d0690b721480df04b1d915bd3ff3bd1901698473ce6ba06ca054756469c",
+      "identical": true
+    },
+    {
+      "shot": "02",
+      "frame": 23,
+      "rgb48_sha256": "294a05a13399dd880d6a1d098154f28119a9f6edbd4c6f8b45742a2f15dd73d9",
+      "identical": true
+    },
+    {
+      "shot": "02",
+      "frame": 50,
+      "rgb48_sha256": "093e311b94549e4031d85447ec384e48c0244883729c4085c4aaa8f669ff91c7",
+      "identical": true
+    },
+    {
+      "shot": "02",
+      "frame": 78,
+      "rgb48_sha256": "ca381e92cb983ce3ffffa8897631e75a6c12d8cc775c0bbf8d68eb80a1045aec",
+      "identical": true
+    },
+    {
+      "shot": "03",
+      "frame": 79,
+      "rgb48_sha256": "024b58f788d8ec66f503760e41f1c5ef77246cf339e9df1236045b5d260d2c34",
+      "identical": true
+    },
+    {
+      "shot": "03",
+      "frame": 197,
+      "rgb48_sha256": "3ab50ca72ca54d33e0cdd107f2ae6589a904027977af991bc75e5c25974f4aa9",
+      "identical": true
+    },
+    {
+      "shot": "03",
+      "frame": 316,
+      "rgb48_sha256": "77e5888417ef432517042c39e58cf13921d48751eb7dbe938d4eaea53340a388",
+      "identical": true
+    },
+    {
+      "shot": "04",
+      "frame": 317,
+      "rgb48_sha256": "3788e58a2201120c4de8fbc1aa44a20498441a8bc60c43028e2f8cca7675f399",
+      "identical": true
+    },
+    {
+      "shot": "04",
+      "frame": 333,
+      "rgb48_sha256": "88536e2b0ddc268f21f1ed8f1515e4827a7219ba49fe2f57290fcbea40c17d9d",
+      "identical": true
+    },
+    {
+      "shot": "04",
+      "frame": 349,
+      "rgb48_sha256": "21ef1d9fceda1db01428402b1d1a5c734cc09d82b5b636c807bd5f826c16b9e6",
+      "identical": true
+    },
+    {
+      "shot": "05",
+      "frame": 350,
+      "rgb48_sha256": "c0b5c3b5cbab8c0ff23503325632b31d9b017a35a8dd6f12d7a335e160386115",
+      "identical": true
+    },
+    {
+      "shot": "05",
+      "frame": 451,
+      "rgb48_sha256": "7bd8d051570e517996ba6065cf30a30814917069cf1f6a2d0aa5421b25411ed5",
+      "identical": true
+    },
+    {
+      "shot": "05",
+      "frame": 552,
+      "rgb48_sha256": "cf7ad74fc7312f831490943c891ef04be451bd47f7ec7aebab9a209f65f1b827",
+      "identical": true
+    },
+    {
+      "shot": "06",
+      "frame": 553,
+      "rgb48_sha256": "ad0fc8c50d68b4a0c783da6db8b458d1101f3cfcd2a14e3d93283544f48cd718",
+      "identical": true
+    },
+    {
+      "shot": "06",
+      "frame": 594,
+      "rgb48_sha256": "582715f3b35abcc5510e6ad72202dc20b2cd128bf9389bf91d4fce58e2f76be0",
+      "identical": true
+    },
+    {
+      "shot": "06",
+      "frame": 636,
+      "rgb48_sha256": "0e5198cc967397a13c1aaaf4db6026f7a00112d3797dca57ff570aa85c89a9e8",
+      "identical": true
+    },
+    {
+      "shot": "07",
+      "frame": 637,
+      "rgb48_sha256": "4139d620ef850b80591fdd028c7eef426275ae96f58a0b4fc91d3f47d854a3a3",
+      "identical": true
+    },
+    {
+      "shot": "07",
+      "frame": 654,
+      "rgb48_sha256": "8af24aad732392831daeee08eb29f758b3d60d26ec751fec617620b73a5f654a",
+      "identical": true
+    },
+    {
+      "shot": "07",
+      "frame": 672,
+      "rgb48_sha256": "8fdd4c74cf529301c76eba69f163d36b40ebca0fe6379238b55cac3d68938b7b",
+      "identical": true
+    }
+  ]
+}

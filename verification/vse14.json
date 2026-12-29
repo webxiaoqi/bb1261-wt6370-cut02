@@ -1,0 +1,100 @@
+[
+  {
+    "frame": 1,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "fcc3069f98d4939c6687fb1309a5b7c5505cfd52d2a59241a09d3486fba13185"
+  },
+  {
+    "frame": 22,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "da264d0690b721480df04b1d915bd3ff3bd1901698473ce6ba06ca054756469c"
+  },
+  {
+    "frame": 23,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "294a05a13399dd880d6a1d098154f28119a9f6edbd4c6f8b45742a2f15dd73d9"
+  },
+  {
+    "frame": 78,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "ca381e92cb983ce3ffffa8897631e75a6c12d8cc775c0bbf8d68eb80a1045aec"
+  },
+  {
+    "frame": 79,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "024b58f788d8ec66f503760e41f1c5ef77246cf339e9df1236045b5d260d2c34"
+  },
+  {
+    "frame": 316,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "77e5888417ef432517042c39e58cf13921d48751eb7dbe938d4eaea53340a388"
+  },
+  {
+    "frame": 317,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "3788e58a2201120c4de8fbc1aa44a20498441a8bc60c43028e2f8cca7675f399"
+  },
+  {
+    "frame": 349,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "21ef1d9fceda1db01428402b1d1a5c734cc09d82b5b636c807bd5f826c16b9e6"
+  },
+  {
+    "frame": 350,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "c0b5c3b5cbab8c0ff23503325632b31d9b017a35a8dd6f12d7a335e160386115"
+  },
+  {
+    "frame": 552,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "cf7ad74fc7312f831490943c891ef04be451bd47f7ec7aebab9a209f65f1b827"
+  },
+  {
+    "frame": 553,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "ad0fc8c50d68b4a0c783da6db8b458d1101f3cfcd2a14e3d93283544f48cd718"
+  },
+  {
+    "frame": 636,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "0e5198cc967397a13c1aaaf4db6026f7a00112d3797dca57ff570aa85c89a9e8"
+  },
+  {
+    "frame": 637,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "4139d620ef850b80591fdd028c7eef426275ae96f58a0b4fc91d3f47d854a3a3"
+  },
+  {
+    "frame": 672,
+    "pixels_equal": true,
+    "max_difference": 0,
+    "mean_difference": 0.0,
+    "pixel_digest": "8fdd4c74cf529301c76eba69f163d36b40ebca0fe6379238b55cac3d68938b7b"
+  }
+]

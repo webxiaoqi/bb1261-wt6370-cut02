@@ -1,0 +1,193 @@
+{
+  "source_sha256": "b7f060874245db5d82a71575a79813cb4bd42677a4bc837904115a2e85a8f957",
+  "version": "5.3.1",
+  "scenes": [
+    "6370   /   Northwind   /   Assembly"
+  ],
+  "camera": "A | Continuous orbit",
+  "markers": [
+    {
+      "frame": 1,
+      "event": "01 | Foundation"
+    },
+    {
+      "frame": 26,
+      "event": "Anchor plate"
+    },
+    {
+      "frame": 60,
+      "event": "Lock"
+    },
+    {
+      "frame": 93,
+      "event": "Lower tower"
+    },
+    {
+      "frame": 147,
+      "event": "Middle tower"
+    },
+    {
+      "frame": 201,
+      "event": "Upper tower"
+    },
+    {
+      "frame": 216,
+      "event": "Yaw race"
+    },
+    {
+      "frame": 239,
+      "event": "Bedplate"
+    },
+    {
+      "frame": 274,
+      "event": "Generator"
+    },
+    {
+      "frame": 295,
+      "event": "Gearbox"
+    },
+    {
+      "frame": 310,
+      "event": "Bearing"
+    },
+    {
+      "frame": 349,
+      "event": "Drive shaft"
+    },
+    {
+      "frame": 381,
+      "event": "Weather cover"
+    },
+    {
+      "frame": 411,
+      "event": "Hub"
+    },
+    {
+      "frame": 468,
+      "event": "Blade A"
+    },
+    {
+      "frame": 496,
+      "event": "Blade B"
+    },
+    {
+      "frame": 524,
+      "event": "Blade C"
+    },
+    {
+      "frame": 551,
+      "event": "Nose closed"
+    },
+    {
+      "frame": 552,
+      "event": "First rotation"
+    },
+    {
+      "frame": 600,
+      "event": "Steady speed"
+    },
+    {
+      "frame": 672,
+      "event": "End"
+    }
+  ],
+  "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "max_bounces": 0,
+    "temporal_blur": true,
+    "shutter": 0.20000000298023224,
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.2199999988079071,
+    "gamma": 1.0,
+    "png_format": "PNG",
+    "channels": "RGB",
+    "depth": "16",
+    "output_path": "//../04_render/shot_01/f_"
+  },
+  "unit_system": "METRIC",
+  "meters_per_BU": 10.0,
+  "groups": [
+    "01   /   Studio plinth",
+    "02   /   Anchors and torquing",
+    "03   /   Tapered tower",
+    "04   /   Yaw and bedplate",
+    "05   /   Powertrain",
+    "06   /   Nacelle fairings",
+    "07   /   Rotor",
+    "08   /   Blade A",
+    "09   /   Blade B",
+    "10   /   Blade C",
+    "11   /   Nose cone",
+    "12   /   Motion controls",
+    "13   /   Cinematography"
+  ],
+  "simulation_cache_count": 0,
+  "external_libraries": 0,
+  "scripts_auto_run": false,
+  "data_block_counts": {
+    "actions": 68,
+    "armatures": 1,
+    "cameras": 1,
+    "collections": 13,
+    "curves": 47,
+    "images": 1,
+    "materials": 16,
+    "meshes": 349,
+    "objects": 944,
+    "texts": 1,
+    "worlds": 1
+  },
+  "zero_user_blocks": {},
+  "images": [
+    {
+      "name": "Atelier | panoramic softboxes",
+      "type": "FILE",
+      "packed": true,
+      "size": [
+        768,
+        384
+      ]
+    }
+  ],
+  "fonts": [],
+  "unpacked_or_absolute_paths": [],
+  "missing_references": [],
+  "drivers": [
+    {
+      "object": "Main drive",
+      "property": "rotation_euler",
+      "axis": 1,
+      "kind": "AVERAGE",
+      "targets": [
+        [
+          "RIG | Drive",
+          "pose.bones[\"DRIVE\"].rotation_euler[1]"
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "object": "Rotor carrier",
+      "property": "rotation_euler",
+      "axis": 1,
+      "kind": "AVERAGE",
+      "targets": [
+        [
+          "RIG | Drive",
+          "pose.bones[\"DRIVE\"].rotation_euler[1]"
+        ]
+      ],
+      "valid": true
+    }
+  ],
+  "keyframe_channels": 222,
+  "keyframe_points": 1891,
+  "constraint_targets_missing": [],
+  "mesh_validation_changes": [],
+  "unique_mesh_vertices": 60552,
+  "unique_mesh_polygons": 63439,
+  "pass": true
+}

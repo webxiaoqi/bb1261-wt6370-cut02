@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-24T15:07:20+08:00",
+  "compared": 672,
+  "rgb48_byte_identical": 0,
+  "worst_abs_step": 1,
+  "worst_frame_mean_absolute_step": 0.09015754,
+  "mean_step": 0.05344425169642857,
+  "channel_samples_over_3_fraction": 0.0,
+  "wh": "1920x1080",
+  "method": "Match all RGB16 channel values to native source pixels without resizing. Blender VSE uses float colour conversion. Error units are code values out of 65535."
+}

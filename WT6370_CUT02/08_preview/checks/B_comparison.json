@@ -1,0 +1,28 @@
+{
+  "paired_frames": 120,
+  "different_frames": 119,
+  "threshold_abs": 0.0001,
+  "peak_abs_difference": 0.79638671875,
+  "max_differing_cells": 534133,
+  "peak_cell_frame": 35,
+  "f60_cells": 208619,
+  "f120_cells": 211213,
+  "mean_wake_abs_f60_to_120": 0.011960334006547425,
+  "omitted": [
+    "Aerofoil 1",
+    "Aerofoil 2",
+    "Aerofoil 3",
+    "Spinner cowl"
+  ],
+  "retained": [
+    "Boundary  /  mast",
+    "Boundary  /  nacelle"
+  ],
+  "grid": [
+    112,
+    112,
+    112
+  ],
+  "match_inlet_and_time": true,
+  "description": "Paired tracer field comparison. Absolute density differences are visual diagnostics, not a performance or pressure estimate."
+}

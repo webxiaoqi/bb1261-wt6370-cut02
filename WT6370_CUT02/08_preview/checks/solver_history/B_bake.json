@@ -1,0 +1,11 @@
+{
+  "version": "5.3.1",
+  "frames": 120,
+  "resolution": 112,
+  "comparison_control": false,
+  "baked": true,
+  "vdb_count": 120,
+  "vdb_bytes": 329571004,
+  "elapsed_sec": 1314.9638763000257,
+  "sha256_source": "b7f060874245db5d82a71575a79813cb4bd42677a4bc837904115a2e85a8f957"
+}

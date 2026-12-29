@@ -1,0 +1,7 @@
+﻿name,effector,surface_distance,subframes,velocity_factor,active
+Aerofoil 1,COLLISION,0.8199999928474426,1,1.0,True
+Aerofoil 2,COLLISION,0.8199999928474426,1,1.0,True
+Aerofoil 3,COLLISION,0.8199999928474426,1,1.0,True
+Boundary  /  mast,COLLISION,0.44999998807907104,0,1.0,True
+Boundary  /  nacelle,COLLISION,0.44999998807907104,0,1.0,True
+Spinner cowl,COLLISION,0.5799999833106995,1,1.0,True

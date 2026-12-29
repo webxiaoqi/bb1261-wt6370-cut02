@@ -1,0 +1,17 @@
+{
+  "same_as_prior_native_motion_and_fields": true,
+  "rigid_body_tracks": 3840,
+  "rebake_matched": true,
+  "rotor_samples": 120,
+  "gas_samples": 120,
+  "gas_reference_reused": true,
+  "gas_field_change": "No simulation resolution change, native image resolution updated. Grid unchanged at 112^3. Source and comparison use identical original caches or original readouts.",
+  "cache_sha256_chain": "5ff6e6acbf89c9a0a9ae3cc9c594666bbf0d6742add235bd51169a620a07e386",
+  "original_solver_records": "solver_history",
+  "A_baked_source": "fe0d57fab880e139b2538de5a5dcedaec9ef7c3d897175e50f544846415f9bfa",
+  "B_baked_source": "9b19d6cd46d4192e25d63345968526537b342acbca60fbcf62349864c65feefb",
+  "samples_previous_render_unchanged": true,
+  "tracer_comparison_source": "Same field checksums for the 120 primary grids. Comparison images, CSV and other control fields refer to the original paired solve.",
+  "control_caveat": "No new gas simulation performed for a change in output resolution. The B solver and rotor motion are unchanged. Counterfactual A also refers to the initial model with identical motion.",
+  "time": "2026-12-24T13:13:05+08:00"
+}
